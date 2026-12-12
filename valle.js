@@ -115,7 +115,40 @@ small.addEventListener('change',moreLabel);
 posts();
 const detail=([title,desc],ic='')=>`<details><summary>${ic?icon(ic):''}${esc(title)}${icon('ChevronDown')}</summary><p>${esc(desc)}</p></details>`;
 $('#version').textContent='Versión '+version;
-$('#plan').innerHTML=etapas.map(([title,ic,items],i)=>`<section class="step" style="--tone:${['#92c29e','var(--hot)','#abb8c2'][i]}"><h3>${icon(ic)}${esc(title)}</h3>${items.map(d=>detail(d)).join('')}</section>`).join('');
+const temas = [
+ ['valle','El valle','Compass','cabana','Explora el pueblo y la ribera.','Calcula el tiempo que te queda para volver antes de la tormenta.'],
+ ['base','El búnker','Pickaxe','huerto','Construye bajo tierra.','Mantén el aire limpio y el huerto en marcha con la energía que consigas.'],
+ ['helios','HELIOS‑7','Zap','molinos','Tres torres, dos en marcha.','Devuelve la luz a la estación y sigue la pista de la red de emergencia.'],
+ ['coop','Cooperativo','Radio','puesto','Sobrevivir en pareja.','Probamos cómo compartir el valle con otra persona en una red local.']
+];
+const objetivos=etapas.flatMap(([estado,ic,items],i)=>items.map(([titulo,info,tema])=>({estado,ic,titulo,info,tema,i})));
+$('#legend').innerHTML=etapas.map(([nombre,ic],i)=>`<span class="phase-${i}">${icon(ic)}${esc(nombre)}</span>`).join('');
+$('#plan').innerHTML=temas.map(([id,titulo,ic,foto,clave,desc])=>{
+ const tareas=objetivos.filter(t=>t.tema===id);
+ return `<section class="step">
+  <h3>${icon(ic)}${esc(titulo)}</h3>${img(foto)}
+  <p class="hook"><strong>${esc(clave)}</strong> ${esc(desc)}</p>
+  <div>${tareas.map(t=>`<details class="phase-${t.i}">
+   <summary>${icon(t.ic)}<span><span class="sr">${esc(t.estado)}. </span>${esc(t.titulo)}</span>${icon('ChevronDown')}</summary>
+   <p><b>${esc(t.estado)}</b> ${esc(t.info)}</p>
+  </details>`).join('')}</div>
+ </section>`;
+}).join('');
+
+const chapters=$$('.chapters button');
+function readChapter(index){
+ chapters.forEach((button,i)=>{
+  button.setAttribute('aria-pressed',i===index);
+  document.getElementById(button.getAttribute('aria-controls')).hidden=i!==index;
+ });
+}
+chapters.forEach((button,i)=>button.onclick=()=>readChapter(i));
+$$('[data-next]').forEach(button=>button.onclick=()=>{
+ const index=Number(button.dataset.next);
+ readChapter(index);
+ chapters[index].focus({preventScroll:true});
+ $('.chapters').scrollIntoView({block:'nearest'});
+});
 $('#guide').innerHTML=guia.map(([ic,...d])=>detail(d,ic)).join('');
 
 const tags=['Todo',...new Set(medios.map(m=>m[2]))];
@@ -189,8 +222,12 @@ article();scrollNav();
 function share(){
  const p=entradas.find(x=>location.hash==='#entrada/'+x.id);
  const pub=/^https?:$/.test(location.protocol)&&!/^localhost$|^127\.|^0\.|^192\.168\.|^10\.|^172\.(1[6-9]|2\d|3[01])\.|^\[::1\]$|\.local$/i.test(location.hostname);
- const msg=p?'BELOW ZERO SKY — '+p.titulo+'\n\n'+p.resumen:'BELOW ZERO SKY\n\nEl vuelo 72 cayó en el valle. ¿Qué construirías antes de la primera tormenta? Descubre el mundo, el refugio y los avances de este juego de supervivencia en desarrollo.\n\n#BelowZeroSky #DesarrolloIndie';
- modal('share-dialog',`<section class="sharebox"><h3 id="modalTitle">Compartir ${p?'entrada':'proyecto'}</h3><p>${pub?'Copia el texto y el enlace para compartirlos.':'Copia el texto para tus redes. Esta vista local no tiene un enlace público.'}</p><textarea id="message" aria-label="Texto para compartir" rows="6">${esc(msg+(pub?'\n\n'+location.href:''))}</textarea><button class="btn primary" data-action="copiar">${icon('Copy')}Copiar texto</button></section>`);
+ const section=$('nav a[aria-current]')?.hash;
+ const topic=section==='#ruta'?['roadmap','Descubre qué funciona ya en el valle, qué estamos probando y qué planeamos para el búnker, HELIOS‑7 y el cooperativo.']:
+  section==='#historia'?['historia','El vuelo 72 se parte sobre el valle. Entre los restos del avión y la próxima tormenta, una señal de radio te pone sobre la pista de HELIOS‑7. Lee la historia y mira el prólogo.']:null;
+ const url=p||!topic?location.href:location.href.split('#')[0]+section;
+ const msg=p?'BELOW ZERO SKY — '+p.titulo+'\n\n'+p.resumen:topic?'BELOW ZERO SKY — '+(section==='#ruta'?'Roadmap':'La historia')+'\n\n'+topic[1]:'BELOW ZERO SKY\n\nEl vuelo 72 cayó en el valle. ¿Qué construirías antes de la primera tormenta? Descubre el mundo, el refugio y los avances de este juego de supervivencia en desarrollo.\n\n#BelowZeroSky #DesarrolloIndie';
+ modal('share-dialog',`<section class="sharebox"><h3 id="modalTitle">Compartir ${p?'entrada':topic?.[0]||'proyecto'}</h3><p>${pub?'Copia el texto y el enlace para compartirlos.':'Copia el texto para tus redes. Esta vista local no tiene un enlace público.'}</p><textarea id="message" aria-label="Texto para compartir" rows="6">${esc(msg+(pub?'\n\n'+url:''))}</textarea><button class="btn primary" data-action="copiar">${icon('Copy')}Copiar texto</button></section>`);
 }
 document.addEventListener('click',async e=>{
  const t=e.target.closest('a,button');if(!t)return;

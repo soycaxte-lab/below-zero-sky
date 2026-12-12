@@ -1,5 +1,5 @@
 // De más reciente a más antigua. La página toma las tres primeras para la portada.
-const revision = "bzs-20261212";
+const revision = "bzs-20261212-ruta";
 const version = "0.1.0";
 const entradas = [
  {id:"refugio",fecha:"2026-12-12",tipo:"Construcción",foto:"refugio",titulo:"Un búnker de dos pisos",resumen:"¿Cuánta energía hace falta para vivir bajo tierra? Lo probamos en un refugio de 360 m².",
@@ -44,20 +44,23 @@ const medios = [
  ["via","Sendero entre pinos","El valle"],["puesto","Campamento P24-B","El valle"],["poster-martillo","El golpe del martillo","Vídeos","martillo"]
 ];
 
+// Cada objetivo conserva su tema al cambiar de estado en el editor.
 const etapas = [
  ["Implementado","CircleCheck",[
- ["Construcción bajo tierra","Excavación por celdas, escaleras, escotilla, vigas y refuerzos de metal."],
- ["Supervivencia y cultivos","Hambre, sed, cocina, tres cultivos y misiones del huerto."],
- ["Energía, agua y aire","Generadores, baterías, depósitos, filtros y ventilación."],
- ["Exploración del valle","Introducción, fauna, mapa, inventario y misión eólica de HELIOS-7."]]],
+ ["Explorar el valle","Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer a una manada por sus aullidos.","valle"],
+ ["Excavar y reforzar","Usa la pala para abrir salas. Coloca vigas, refuerza las paredes y conecta los pisos con escaleras.","base"],
+ ["Cultivar y cocinar","Cada cultivo tiene sus propias necesidades de riego. Las misiones del huerto te guían hasta la primera cosecha.","base"],
+ ["Agua, aire y energía","Bombea agua, conecta baterías y equilibra el consumo de los filtros y la ventilación.","base"],
+ ["Restaurar la red eólica","Repara el molino averiado con la llave y recupera el suministro de la estación para recargar baterías.","helios"]]],
  ["En pruebas","CircleDot",[
- ["Recorrido de principio a fin","Comprobar la progresión desde el accidente hasta el primer refugio sin atajos de desarrollo."],
- ["Consumo del refugio","Probar la autonomía, la calidad del aire y el guardado en bases de varios niveles."],
- ["Cooperativo local","Prototipo para dos personas en la misma red. La sincronización de los cambios del mundo sigue incompleta."]]],
+ ["El primer refugio","Estamos probando el recorrido desde el accidente hasta la primera tormenta, sin atajos de desarrollo.","valle"],
+ ["Bases de varios pisos","Medimos cuánto aguantan las baterías y los filtros, y comprobamos que las conexiones se conserven al cargar la partida.","base"],
+ ["Dos en la misma red","El prototipo local comparte el inicio de la partida, la hora y el movimiento de los dos jugadores.","coop"]]],
  ["En el plan","CircleDashed",[
- ["Más lugares para explorar","Ampliar las rutas y los edificios abandonados del valle."],
- ["El misterio de HELIOS","Profundizar en la historia a través de las instalaciones enterradas y las comunicaciones."],
- ["Cooperativo por internet","Extender las partidas compartidas más allá de la red local. Sin fecha confirmada."]]]
+ ["Nuevas rutas","Queremos abrir más caminos y dar motivos para explorar los edificios abandonados.","valle"],
+ ["El misterio de HELIOS","Queremos ampliar la historia con mensajes de radio y registros en las instalaciones subterráneas.","helios"],
+ ["Un mundo compartido","Queda por sincronizar los cambios que hace cada jugador para que ambos vean el mismo refugio.","coop"],
+ ["Partidas por internet","La meta es poder jugar juntos desde redes distintas. Todavía no hay fecha confirmada.","coop"]]]
 ];
 
 const guia = [
