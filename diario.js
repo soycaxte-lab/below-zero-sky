@@ -1,8 +1,22 @@
-const revision = "33f7d43b-2671-42e0-bfa3-c5b3400c8f13";
+const revision = "79db31fb-c10c-4058-aa66-ac2fb2129bc6";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "agua-del-subsuelo",
+    "fecha": "2026-12-12",
+    "tipo": "Supervivencia",
+    "foto": "agua",
+    "titulo": "Agua limpia sin electricidad",
+    "resumen": "Después de la primera tormenta llega un aviso por radio. El lago está contaminado y el agua que necesitas está bajo tus pies.",
+    "texto": [
+      "Al abrirse la primera ventana después de la tormenta, la red de emergencia te pide que consigas agua potable. Para encontrar un manantial tendrás que cavar al menos seis metros. Antes de bajar, deja sitio para la instalación.",
+      "Coloca la bomba manual sobre la fuente y un depósito a cinco metros o menos. El filtro de arena, grava y carbón tiene que quedar a menos de dos metros y medio del depósito. Si lo dejas al otro lado de la sala, el agua seguirá contaminada.",
+      "El filtro funciona sin electricidad. Mientras limpia el agua, puedes reservar la energía del búnker para la ventilación y las luces del huerto."
+    ],
+    "firma": "ddbb4a6532ad9cc2a5a2"
+  },
   {
     "id": "refugio",
     "fecha": "2026-12-12",
@@ -286,8 +300,8 @@ const etapas = [
         "cultivos"
       ],
       [
-        "Agua, aire y energía",
-        "Bombea agua, conecta baterías y equilibra el consumo de los filtros y la ventilación.",
+        "Aire y energía",
+        "Alimenta el refugio con generadores y baterías. Ajusta la ventilación y los filtros para que el humo no se acumule bajo tierra.",
         "base",
         "suministros"
       ],
@@ -296,6 +310,12 @@ const etapas = [
         "Repara el molino averiado con la llave y recupera el suministro de la estación para recargar baterías.",
         "helios",
         "red-eolica"
+      ],
+      [
+        "Agua potable sin electricidad",
+        "Sigue el aviso de la radio después de la primera tormenta. Busca agua en profundidad y conecta una bomba manual, un depósito y un filtro para poder beberla.",
+        "base",
+        "agua-potable"
       ]
     ]
   ],
