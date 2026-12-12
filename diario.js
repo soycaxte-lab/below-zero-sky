@@ -1,8 +1,22 @@
-const revision = "09803703-396a-4195-9be8-fa61651569a6";
+const revision = "a270baf4-29ab-4239-bc6e-30f6dbee86ab";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "niveles-de-habitacion",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Más espacio para crecer",
+    "resumen": "Cada habitación tiene tres niveles. Desde HELIOS puedes ver qué le falta a tu taller o cuánto ganaría tu huerto con otra lámpara.",
+    "texto": [
+      "Con 8 m², una lámpara en servicio y el mobiliario adecuado puedes pasar al nivel II. El nivel III pide 20 m², dos lámparas encendidas y equipamiento adicional. La consola muestra los materiales que tienes y los que gastarás antes de confirmar.",
+      "En el nivel III, dormir devuelve hasta 40 puntos extra de salud y las vendas de la enfermería curan el doble. El taller ahorra hasta tres tablas por lote. En el invernadero, los cultivos crecen un 60 % más rápido con el mismo riego por cosecha.",
+      "Si se corta la corriente, la habitación funciona al nivel que todavía puede mantener. Recuperas las ventajas al restablecer el suministro. También puedes cambiar el uso de una zona y volver al anterior sin pagar dos veces por sus mejoras."
+    ],
+    "firma": "fb68b484ad1ad27282d5"
+  },
   {
     "id": "habitaciones-del-bunker",
     "fecha": "2026-12-12",
@@ -353,7 +367,7 @@ const etapas = [
       ],
       [
         "Habitaciones del búnker",
-        "Define dormitorios, talleres, enfermerías e invernaderos en cada piso. Controla las lámparas por zona y conserva los ajustes al cargar la partida.",
+        "Delimita las habitaciones, controla sus luces y mejora cada uso hasta el nivel III. El espacio, el mobiliario y la energía determinan qué ventajas están activas.",
         "base",
         "habitaciones"
       ]
