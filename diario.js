@@ -1,8 +1,22 @@
-const revision = "a9ff1840-193c-4643-adaf-4cef769c7df7";
+const revision = "09803703-396a-4195-9be8-fa61651569a6";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "habitaciones-del-bunker",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Un lugar para cada tarea",
+    "resumen": "Marca habitaciones en el plano, ponles nombre y controla sus luces desde el centro del búnker.",
+    "texto": [
+      "Si compartes el espacio entre la cama y la mesa de trabajo, puedes separar el dormitorio del taller sin levantar otra pared. Marca las celdas a mano o usa «Todo el recinto» para seleccionar hasta los tabiques. Elige un nombre y un uso para cada zona.",
+      "Dormir en el dormitorio recupera hasta 15 puntos de vida adicionales. En el taller ahorras una tabla por lote al fabricar en la mesa con recetas que piden cuatro o más tablas. En la enfermería las vendas curan un 50 % más.",
+      "El invernadero acelera el crecimiento un 25 % con el mismo riego total. Si escasea la energía, puedes apagar las luces del dormitorio y dejar encendidas las del huerto. Los cultivos que necesitan luz siguen dependiendo de ella."
+    ],
+    "firma": "4e8f00a9e48a02fa96a8"
+  },
   {
     "id": "centro-de-control",
     "fecha": "2026-12-12",
@@ -336,6 +350,12 @@ const etapas = [
         "Consulta las reservas, el plano y la cámara de la entrada. Da prioridad a los equipos esenciales de cada circuito y conserva tus ajustes al guardar.",
         "base",
         "centro-de-control"
+      ],
+      [
+        "Habitaciones del búnker",
+        "Define dormitorios, talleres, enfermerías e invernaderos en cada piso. Controla las lámparas por zona y conserva los ajustes al cargar la partida.",
+        "base",
+        "habitaciones"
       ]
     ]
   ],
