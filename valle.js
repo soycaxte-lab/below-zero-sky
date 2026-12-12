@@ -115,6 +115,12 @@ small.addEventListener('change',moreLabel);
 posts();
 const detail=([title,desc],ic='')=>`<details><summary>${ic?icon(ic):''}${esc(title)}${icon('ChevronDown')}</summary><p>${esc(desc)}</p></details>`;
 $('#version').textContent='Versión '+version;
+const fechaAvance=entradas.map(p=>p.fecha).sort().at(-1);
+if(fechaAvance){
+ const sello=$('#ruta time');
+ sello.dateTime=fechaAvance.slice(0,7);
+ sello.textContent=new Date(fechaAvance+'T12:00:00').toLocaleDateString('es-ES',{month:'short',year:'numeric'}).replace(' de ',' ');
+}
 const temas = [
  ['valle','El valle','Compass','cabana','Explora el pueblo y la ribera.','Calcula el tiempo que te queda para volver antes de la tormenta.'],
  ['base','El búnker','Pickaxe','huerto','Construye bajo tierra.','Mantén el aire limpio y el huerto en marcha con la energía que consigas.'],
