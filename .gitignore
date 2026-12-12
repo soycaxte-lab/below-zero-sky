@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/estilo.css
+!/diario.js
+!/valle.js
+!/iconos.js
+!/marca.svg
+!/assets/
+/assets/*
+!/assets/*.webp
+!/assets/*.jpg
+!/assets/*.mp4
+!/assets/*.mp3
+!/assets/*.woff2
+!/assets/*-LICENSE.txt

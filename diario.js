@@ -1,0 +1,68 @@
+// De más reciente a más antigua. La página toma las tres primeras para la portada.
+const revision = "bzs-20261212";
+const version = "0.1.0";
+const entradas = [
+ {id:"refugio",fecha:"2026-12-12",tipo:"Construcción",foto:"refugio",titulo:"Un búnker de dos pisos",resumen:"¿Cuánta energía hace falta para vivir bajo tierra? Lo probamos en un refugio de 360 m².",
+ texto:[
+ "Para probar el refugio empezamos por lo que queríamos mantener encendido. En la planta superior pusimos la cama, los bancos de trabajo y la sala de máquinas. Por la escalera del fondo se baja al huerto, donde 24 jardineras comparten el espacio con la instalación de agua.",
+ "Dos generadores se quedaron cortos en la primera prueba. Con cuatro encendidos tenemos 2.000 W. En la prueba final, con 16 lámparas, seis filtros de aire y dos ventiladores, medimos 1.760 W de consumo. Quedan 240 W de margen antes de recurrir a las baterías.",
+ "Volvimos a abrir la partida para asegurarnos de que los 30 cables y las 24 conexiones de riego seguían en su sitio. La prueba terminó al bajar por la escalera y volver a pisar el suelo del huerto."
+ ],fotos:["generadores","huerto"]},
+ {id:"vuelo-72",fecha:"2026-12-12",tipo:"Cinemática",foto:"vuelo",titulo:"Vuelo 72, el inicio de la historia",resumen:"El pueblo, el fallo en pleno vuelo y la caída en el bosque que da comienzo a tu partida.",
+ texto:[
+ "Durante unos segundos, el pueblo se ve entero desde el aire. Luego falla un motor. El avión se parte y la cola cae entre los pinos del sector B6, justo donde recuperas el control.",
+ "Rodamos el prólogo dentro del valle con el mismo modelo de la cola que encontrarás al explorar los restos. El último plano toma la posición y la orientación del jugador. Tras el golpe, los motores dejan paso a la respiración del bosque y a los latidos.",
+ "La secuencia dura 22 segundos. Se puede saltar con Esc o Espacio y volver a ver desde el menú de pausa. La voz de radio es sintética."
+ ],video:"accidente",fotos:["accidente"]},
+ {id:"helios-7",fecha:"2026-12-12",tipo:"Misiones",foto:"molinos",titulo:"Vuelve la luz a HELIOS‑7",resumen:"Tres aerogeneradores, una avería y una razón para volver al norte del valle.",
+ texto:[
+ "Dos torres sostienen las luces rojas de emergencia. Al llegar a la estación se activa una misión secundaria y el mapa marca el aerogenerador averiado en I3.",
+ "Hay que acertar tres ajustes con la llave. Cada giro tiene su propio sonido y el progreso se guarda. Al completar el último, las aspas aceleran poco a poco, las luces de la estación cambian a blanco y la consola exterior permite recargar baterías para llevar al búnker.",
+ "La recompensa es un panel solar y una batería de 2.000 Wh. El último cambio se escucha al caminar. Ahora cada torre emite su propio sonido según la velocidad de giro y la distancia."
+ ],video:"helios",audio:"aspas",sonido:"El sonido de las aspas",fotos:["estacion"]},
+ {id:"interiores",fecha:"2026-12-11",tipo:"Mundo",foto:"casa",titulo:"Las casas del pueblo cobran vida",resumen:"Una sala con piano, cocinas amuebladas y pequeñas pistas sobre quién vivía aquí.",
+ texto:["En la casa de la tertulia, los sillones miran hacia la chimenea. Hay un piano contra la pared y una mesa de comedor cerca de la entrada. Queríamos que al cruzar la puerta se entendiera cómo se usaba cada rincón antes de las tormentas.","Al explorar el pueblo puedes registrar cajones y recuperar materiales de algunos muebles. Cada casa es también una decisión sobre qué vale la pena cargar de vuelta al refugio."],fotos:["pueblo","cabana"]},
+ {id:"martillo",fecha:"2026-12-11",tipo:"Construcción",foto:"poster-martillo",titulo:"El martillo y los refuerzos",resumen:"La mano mantiene el agarre durante el golpe y cada material suena diferente.",
+ texto:["El mensaje para reforzar aparece al tener el martillo en la mano. Para que el golpe se entienda en primera persona, ajustamos el pulgar y los dedos alrededor del mango y usamos la misma mano sin guante que sostiene la piedra.","Las vigas permiten ampliar el búnker. A mayor profundidad, el metal cobra importancia. Al golpearlo se escucha un impacto distinto al de la madera."],video:"martillo"},
+ {id:"manada",fecha:"2026-12-11",tipo:"Fauna",foto:"poster-lobos",titulo:"El primer aullido",resumen:"Un lobo te detecta y el resto de la manada responde desde el bosque.",
+ texto:["Antes de que los lobos se acerquen, uno levanta la cabeza y aúlla. Los demás responden desde distintos puntos. Por la noche, el sonido da la primera pista sobre la dirección de la manada.","Ajustamos el movimiento de la cabeza y la apertura del hocico al ritmo del sonido, tanto para el primer lobo como para los que le contestan."],video:"lobos",audio:"manada",sonido:"La manada de noche"},
+ {id:"cultivos",fecha:"2026-12-10",tipo:"Supervivencia",foto:"cultivo",titulo:"Una cosecha para cada refugio",resumen:"La luz, el agua disponible y el tiempo hasta la tormenta cambian qué conviene sembrar.",
+ texto:["Los hongos crecen sin luz con un litro de agua en 90 segundos. La lechuga necesita luz, dos litros y dos minutos. Para cosechar tres papas hacen falta cuatro litros, luz y cuatro minutos.","Cada alimento sacia de forma distinta. Las tareas secundarias del huerto también tienen recompensas independientes, así que puedes empezar con el cultivo que mejor encaje en tu refugio."],fotos:["huerto","agua"]},
+ {id:"equipo",fecha:"2026-12-10",tipo:"Jugabilidad",foto:"equipo",titulo:"Preparar una expedición",resumen:"Equipo, fabricación y misiones en el mapa del valle.",
+ texto:["En el inventario puedes equipar o quitar prendas y llevar el casco con linterna junto con la máscara. La tecla F permite encender la luz sin cambiar de herramienta.","Desde el mapa se ve el río, la carretera y el pueblo. Puedes localizar tu posición y seguir la misión activa. En el menú de fabricación puedes fijar una receta para consultar lo que falta."],fotos:["mapa","taller"]},
+ {id:"campamento",fecha:"2026-12-10",tipo:"Mundo",foto:"puesto",titulo:"Una parada en el puesto P24-B",resumen:"Un claro del bosque donde encender el fuego y rescatar piezas de un generador averiado.",
+ texto:["En el campamento abandonado se puede encender el fogón, cocinar y apagarlo para conservar la madera. El momento en que aparece la llama coincide con el gesto del encendedor.","El generador del puesto está averiado. Puedes desmontarlo para recuperar un circuito y chatarra, dos recursos que te servirán al volver al búnker."],fotos:["via","gasolinera"]}
+];
+
+const medios = [
+ ["accidente","Los restos del vuelo 72","El valle"],["cabana","La cabaña del pescador","El valle"],["molinos","El parque eólico del norte","El valle"],
+ ["refugio","Dormitorio y taller","Búnker"],["generadores","Sala de máquinas","Búnker"],["huerto","Huerto subterráneo","Búnker"],
+ ["vuelo","El accidente","Vídeos","accidente"],["poster-helios","La reparación de I3","Vídeos","helios"],["poster-lobos","La llamada de la manada","Vídeos","lobos"],
+ ["pueblo","Calle del pueblo","El valle"],["gasolinera","Gasolinera del Norte","El valle"],["casa","Casa de la tertulia","El valle"],
+ ["cultivo","La primera cosecha","Búnker"],["agua","Planta de agua","Búnker"],["radio","Radio del refugio","Búnker"],
+ ["mapa","Mapa y seguimiento de misión","Interfaz"],["equipo","Equipo del superviviente","Interfaz"],["taller","Fabricación","Interfaz"],
+ ["via","Sendero entre pinos","El valle"],["puesto","Campamento P24-B","El valle"],["poster-martillo","El golpe del martillo","Vídeos","martillo"]
+];
+
+const etapas = [
+ ["Implementado","CircleCheck",[
+ ["Construcción bajo tierra","Excavación por celdas, escaleras, escotilla, vigas y refuerzos de metal."],
+ ["Supervivencia y cultivos","Hambre, sed, cocina, tres cultivos y misiones del huerto."],
+ ["Energía, agua y aire","Generadores, baterías, depósitos, filtros y ventilación."],
+ ["Exploración del valle","Introducción, fauna, mapa, inventario y misión eólica de HELIOS-7."]]],
+ ["En pruebas","CircleDot",[
+ ["Recorrido de principio a fin","Comprobar la progresión desde el accidente hasta el primer refugio sin atajos de desarrollo."],
+ ["Consumo del refugio","Probar la autonomía, la calidad del aire y el guardado en bases de varios niveles."],
+ ["Cooperativo local","Prototipo para dos personas en la misma red. La sincronización de los cambios del mundo sigue incompleta."]]],
+ ["En el plan","CircleDashed",[
+ ["Más lugares para explorar","Ampliar las rutas y los edificios abandonados del valle."],
+ ["El misterio de HELIOS","Profundizar en la historia a través de las instalaciones enterradas y las comunicaciones."],
+ ["Cooperativo por internet","Extender las partidas compartidas más allá de la red local. Sin fecha confirmada."]]]
+];
+
+const guia = [
+ ["CloudLightning","¿Cómo funcionan las tormentas?","Durante las ventanas de aire limpio puedes salir a explorar. Al recibir la alerta, regresa al búnker, cierra la escotilla y vigila el aire. Si tienes generadores encendidos, los filtros también tendrán que ocuparse del humo."],
+ ["Pickaxe","¿Qué puedo construir?","Excava con la pala, refuerza las galerías con el martillo y conecta los niveles con escaleras. Añade una cama, un taller, luz, depósitos y cultivos. Cada aparato conectado compite por la energía disponible."],
+ ["Compass","¿Qué hay en la superficie?","El pueblo del puente, la cabaña del pescador, el puesto P24-B y los aerogeneradores de HELIOS-7. El mapa permite seguir la misión activa y marcar tus propios puntos de interés."],
+ ["Radio","¿Cuándo se podrá jugar?","El proyecto está en desarrollo para PC con Windows. La partida individual se prueba internamente y el cooperativo local es experimental. Todavía no hay una fecha pública de lanzamiento."]
+];

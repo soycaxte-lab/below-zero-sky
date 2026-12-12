@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELOW ZERO SKY — Diario de desarrollo</title>
+<meta name="description" content="Sigue el desarrollo de BELOW ZERO SKY, un juego de supervivencia en primera persona. Descubre el valle, el búnker, las tormentas de HELIOS y los planes del proyecto.">
+<meta name="theme-color" content="#0e1011">
+<meta property="og:title" content="BELOW ZERO SKY · Diario de desarrollo">
+<meta property="og:description" content="Un avión cae en el valle. La próxima tormenta se acerca. ¿Qué construirías bajo tierra?">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://soycaxte-lab.github.io/below-zero-sky/">
+<meta property="og:url" content="https://soycaxte-lab.github.io/below-zero-sky/">
+<meta property="og:site_name" content="BELOW ZERO SKY">
+<meta property="og:image" content="https://soycaxte-lab.github.io/below-zero-sky/assets/below-zero-sky.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BELOW ZERO SKY. Una superviviente contempla el valle de HELIOS al atardecer.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="marca.svg">
+<link rel="stylesheet" href="estilo.css">
+<script src="iconos.js" defer></script>
+<script src="diario.js" defer></script>
+<script src="valle.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#diario">Ir al diario</a>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#inicio"><img src="marca.svg" width="56" height="40" alt="">Below Zero Sky</a>
+  <nav aria-label="Secciones" id="links">
+   <a href="#inicio" aria-current="location">Inicio</a><a href="#diario">Diario</a><a href="#ruta">Hoja de ruta</a><a href="#galeria">Galería</a><a href="#juego">El juego</a>
+  </nav>
+  <div class="tools">
+   <button class="icon audio" title="Activar sonido ambiente" aria-label="Sonido ambiente" aria-pressed="false" data-icon="VolumeX"></button>
+   <button class="share" data-action="compartir"><i data-icon="Share2"></i><span>Compartir</span></button>
+   <button class="icon burger" data-icon="Menu" aria-label="Menú" aria-controls="links" aria-expanded="false"></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="inicio" class="hero" aria-label="Presentación" aria-roledescription="carrusel">
+  <div class="landscape"><img src="assets/portada.webp" class="show" alt="Arte conceptual del valle de HELIOS al atardecer" fetchpriority="high"></div>
+  <div class="wrap stage">
+   <div class="copy" aria-live="polite">
+    <div class="eyebrow"><span></span><b id="kicker">En desarrollo</b></div>
+    <h1>Below Zero Sky</h1>
+    <p class="lead">Sobrevive al accidente, explora el valle y construye tu búnker antes de que llegue la próxima tormenta tóxica.</p>
+    <div class="actions">
+     <button class="btn primary" data-action="cine"><i data-icon="Play"></i>Ver cinemática</button>
+     <a class="btn outline" href="#juego">Explorar el juego<i data-icon="ArrowDown"></i></a>
+    </div>
+   </div>
+   <div class="slider">
+    <span id="num">01</span><div class="progress"><div></div></div><span class="total">03</span>
+    <button class="icon square" data-slide="-1" aria-label="Anterior" data-icon="ChevronLeft"></button>
+    <button class="icon square" data-slide="1" aria-label="Siguiente" data-icon="ChevronRight"></button>
+   </div>
+  </div>
+ </section>
+ <section id="diario" class="block wrap">
+  <div class="row"><h2>Diario de desarrollo</h2><button id="more" class="more" aria-expanded="false" aria-controls="posts">Ver todas las entradas<i data-icon="ArrowRight"></i></button></div>
+  <div id="posts" class="grid"></div>
+ </section>
+ <section id="ruta" class="block">
+  <div class="wrap">
+   <div class="row"><h2>Hoja de ruta</h2><span id="version"></span></div>
+   <div id="plan" class="grid"></div>
+  </div>
+ </section>
+ <section id="galeria" class="wrap block">
+  <div class="row"><h2>Galería</h2><div id="filters" role="group" aria-label="Filtrar galería"></div></div>
+  <div id="gallery" class="grid"></div>
+  <div class="end"><button class="btn outline" id="expand" aria-controls="gallery" aria-expanded="false"></button></div>
+ </section>
+ <section id="juego" class="block">
+  <div class="wrap about">
+   <div><h2>El juego</h2>
+    <p>En 2049, el sistema de intervención atmosférica HELIOS dejó la superficie a merced de tormentas tóxicas. Eres un superviviente del vuelo 72. Entre una tormenta y la siguiente se abre una ventana para salir a buscar provisiones.</p>
+    <p>En esta aventura de supervivencia en primera persona, lo que encuentres arriba decidirá cuánto tiempo podrás vivir bajo tierra.</p>
+    <button class="btn primary" data-action="cine"><i data-icon="Play"></i>Ver cinemática</button>
+   </div>
+   <div id="guide"></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#inicio"><img src="marca.svg" width="46" height="35" alt="">Below Zero Sky</a><span>Proyecto independiente en desarrollo · 2026</span><a href="#inicio">Volver arriba<i data-icon="ArrowUp"></i></a></div></footer>
+<dialog aria-labelledby="modalTitle"><button class="icon close" aria-label="Cerrar" data-close data-icon="X"></button><div id="inside"></div></dialog>
+<div id="notice" role="status"></div>
+<noscript>Activa JavaScript para ver las entradas, la galería y la cinemática.</noscript>
+</body></html>
