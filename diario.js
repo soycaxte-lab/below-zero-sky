@@ -1,8 +1,23 @@
-const revision = "23a8b4bc-28a7-49e5-bc56-c407b3ca117c";
+const revision = "47f971e8-f162-41e8-8cb2-fd18332a6cad";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "industria-del-refugio",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Del mineral a la primera celda HELIOS",
+    "resumen": "Cinco máquinas convierten la chatarra y el mineral del subsuelo en piezas para mantener el búnker, automatizarlo y almacenar energía.",
+    "texto": [
+      "El plano distingue las vetas por color. Desde los seis metros puedes extraer hierro y cobre. Más abajo aparecen geodas de cuarzo y, a partir de los veinte metros, galerías HELIOS con fugas que puedes sellar blindando el suelo.",
+      "En la mesa de trabajo, el rango Electricista abre la trituradora y el horno. Ingeniero incorpora la prensa y el banco electrónico. Con Especialista HELIOS puedes fabricar celdas de 500 Wh para tus baterías.",
+      "Instala un sensor en el centro de control y elige cuándo ahorrar energía. Puedes encender las luces al entrar en una sala o detener la producción durante una tormenta para dar prioridad a los filtros. Si se va la corriente, el pedido queda en la máquina.",
+      "La pestaña Industria muestra el desgaste del equipo. Con el martillo puedes repararlo usando repuestos, metal recuperado o chatarra. También puedes cambiar los acabados y el tono de luz de cada habitación."
+    ],
+    "firma": "e042931166d5ce38aafd"
+  },
   {
     "id": "progresion-tecnologica",
     "fecha": "2026-12-12",
@@ -419,6 +434,12 @@ const etapas = [
         "Explora instalaciones, recupera planos y estudia componentes para avanzar por cinco rangos, desde Superviviente hasta Especialista HELIOS.",
         "base",
         "tecnologia"
+      ],
+      [
+        "Industria del refugio",
+        "Minería por profundidad, cinco máquinas con desgaste y reglas de energía, puertas y luces desde el centro de control.",
+        "base",
+        "industria"
       ]
     ]
   ],
