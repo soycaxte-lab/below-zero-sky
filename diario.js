@@ -1,8 +1,22 @@
-const revision = "79db31fb-c10c-4058-aa66-ac2fb2129bc6";
+const revision = "a9ff1840-193c-4643-adaf-4cef769c7df7";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "centro-de-control",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "generadores",
+    "titulo": "El centro de control del búnker",
+    "resumen": "Si solo te queda un generador en marcha, ¿qué mantienes encendido? Ahora puedes elegir qué equipos reciben energía primero.",
+    "texto": [
+      "La nueva terminal se fabrica en la mesa de trabajo con cuatro placas de metal, dos circuitos, tres cables y una batería. Colócala dentro del refugio con el martillo y pulsa E. El monitor tiene su propia batería de servicio para que puedas usarlo incluso durante un apagón.",
+      "Desde el panel puedes revisar el aire, los cartuchos, las grietas y el agua potable, consultar el plano de cada nivel o mirar hacia fuera por la cámara de la escotilla. En cada circuito puedes encender y apagar equipos y dar prioridad alta a los que necesitas proteger.",
+      "En la prueba del búnker de dos pisos dejamos un solo generador de 500 W para una demanda de 1.760 W. El filtro prioritario siguió funcionando y los equipos encendidos sumaron 490 W. Cuando volvieron los demás generadores, el resto recuperó la alimentación."
+    ],
+    "firma": "0924182cb02caaecafe9"
+  },
   {
     "id": "agua-del-subsuelo",
     "fecha": "2026-12-12",
@@ -316,6 +330,12 @@ const etapas = [
         "Sigue el aviso de la radio después de la primera tormenta. Busca agua en profundidad y conecta una bomba manual, un depósito y un filtro para poder beberla.",
         "base",
         "agua-potable"
+      ],
+      [
+        "Centro de control",
+        "Consulta las reservas, el plano y la cámara de la entrada. Da prioridad a los equipos esenciales de cada circuito y conserva tus ajustes al guardar.",
+        "base",
+        "centro-de-control"
       ]
     ]
   ],
