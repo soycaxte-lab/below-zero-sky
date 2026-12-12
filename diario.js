@@ -1,8 +1,22 @@
-const revision = "a270baf4-29ab-4239-bc6e-30f6dbee86ab";
+const revision = "c5630628-63fe-4bd2-a098-73f8b9d67c58";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "ambiente-de-habitaciones",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Así cambia el búnker por dentro",
+    "resumen": "Al mejorar una habitación, sus muebles e iluminación cambian con ella. Puedes distinguir de un vistazo una cama de enfermería de la que usas para descansar.",
+    "texto": [
+      "En el nivel II aparecen los primeros detalles. El dormitorio gana una manta y un cabecero acolchado, la enfermería incorpora barandillas, el banco del taller estrena cajones y las jardineras reciben tuberías de riego.",
+      "En el nivel III encontrarás luces de lectura, un monitor junto a la cama de la enfermería, un panel de herramientas sobre el banco y barras de cultivo en el huerto. Cada zona tiene su propio tono de luz.",
+      "Los accesorios son decorativos y aprovechan la instalación eléctrica existente. Si se va la corriente, se apagan los indicadores y los muebles se quedan en su sitio."
+    ],
+    "firma": "630ebb67fee111d5e1fe"
+  },
   {
     "id": "niveles-de-habitacion",
     "fecha": "2026-12-12",
@@ -367,7 +381,7 @@ const etapas = [
       ],
       [
         "Habitaciones del búnker",
-        "Delimita las habitaciones, controla sus luces y mejora cada uso hasta el nivel III. El espacio, el mobiliario y la energía determinan qué ventajas están activas.",
+        "Delimita zonas y mejora sus instalaciones hasta el nivel III. Los muebles y la iluminación cambian con cada mejora. El suministro y el equipo disponible determinan los beneficios activos.",
         "base",
         "habitaciones"
       ]
