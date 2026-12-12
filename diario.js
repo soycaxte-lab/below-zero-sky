@@ -1,8 +1,23 @@
-const revision = "cf386eea-ce15-469f-abea-df464727759a";
+const revision = "23a8b4bc-28a7-49e5-bc56-c407b3ca117c";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "progresion-tecnologica",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Cinco rangos para transformar tu refugio",
+    "resumen": "Ahora puedes encontrar planos en el valle, estudiar componentes en la mesa de trabajo y llevar lo aprendido a la computadora del búnker.",
+    "texto": [
+      "Abre Investigación con Tab para ver el siguiente rango y marcar una pista en el mapa. Si encuentras un documento antes de poder usarlo, se guarda sin ocupar espacio en la mochila.",
+      "Al cerrar el primer refugio desde dentro pasas de Superviviente a Constructor. Un esquema eléctrico y el análisis de un circuito te permiten convertirte en Electricista. Conservas el circuito para tu próxima construcción.",
+      "Como Ingeniero puedes reservar agua para beber antes de regar. Si hay 23 litros en un depósito y reservas 20, las jardineras solo pueden usar tres. El rango Especialista HELIOS mejora la purificación y permite priorizar el aire durante las tormentas.",
+      "Las partidas anteriores comienzan en Electricista para conservar las recetas disponibles y mantienen el riego anterior hasta instalar el controlador."
+    ],
+    "firma": "4f0e115d3b10b9fa3fd4"
+  },
   {
     "id": "accesorios-de-blender",
     "fecha": "2026-12-12",
@@ -398,6 +413,12 @@ const etapas = [
         "Delimita zonas y mejora sus instalaciones hasta el nivel III. Cada habitación tiene accesorios propios de madera, tela y metal. El equipo y la energía disponible determinan qué beneficios se mantienen activos.",
         "base",
         "habitaciones"
+      ],
+      [
+        "Investigación y tecnología",
+        "Explora instalaciones, recupera planos y estudia componentes para avanzar por cinco rangos, desde Superviviente hasta Especialista HELIOS.",
+        "base",
+        "tecnologia"
       ]
     ]
   ],
