@@ -1,8 +1,22 @@
-const revision = "c5630628-63fe-4bd2-a098-73f8b9d67c58";
+const revision = "cf386eea-ce15-469f-abea-df464727759a";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "accesorios-de-blender",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "Del banco de trabajo a la lámpara de lectura",
+    "resumen": "Modelamos en Blender los accesorios de las cuatro habitaciones del búnker. En los niveles II y III ya se distinguen las costuras de las mantas y las uniones de cobre del riego.",
+    "texto": [
+      "En el dormitorio, una manta a cuadros cae por los lados de la cama. Con la última mejora aparecen una radio y dos lámparas de lectura. En el taller, cada herramienta cuelga del panel sobre el banco de madera.",
+      "La enfermería tiene barandillas curvas y un monitor que se oscurece cuando se corta la luz. En el invernadero se ven los manómetros y los tubos que sostienen las luces de cultivo.",
+      "Las lecturas de las pantallas son decorativas. Se mantienen los costes y los beneficios de cada mejora."
+    ],
+    "firma": "cda691541ae2632b2244"
+  },
   {
     "id": "ambiente-de-habitaciones",
     "fecha": "2026-12-12",
@@ -381,7 +395,7 @@ const etapas = [
       ],
       [
         "Habitaciones del búnker",
-        "Delimita zonas y mejora sus instalaciones hasta el nivel III. Los muebles y la iluminación cambian con cada mejora. El suministro y el equipo disponible determinan los beneficios activos.",
+        "Delimita zonas y mejora sus instalaciones hasta el nivel III. Cada habitación tiene accesorios propios de madera, tela y metal. El equipo y la energía disponible determinan qué beneficios se mantienen activos.",
         "base",
         "habitaciones"
       ]
