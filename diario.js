@@ -1,8 +1,21 @@
-const revision = "94200757-e33d-4b39-8bea-07d75baf1c33";
+const revision = "43f0dcda-24d1-4bf6-96fc-fa623dbe274f";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "herramientas-del-puesto",
+    "fecha": "2026-12-12",
+    "tipo": "Mundo",
+    "foto": "puesto",
+    "titulo": "La llave está en el campamento",
+    "resumen": "Ya puedes desmontar el generador averiado del puesto P24-B sin volver al búnker a fabricar la llave inglesa.",
+    "texto": [
+      "Busca la pila de cajas de madera junto al generador. Mantén E sobre la de arriba y recoge la llave inglesa. Si ya la llevas en la mochila, el generador te recordará que la equipes.",
+      "Ahora puedes caminar sobre las dos carpas caídas. Antes, una barrera invisible te frenaba al cruzar la lona cerca del cable del generador."
+    ],
+    "firma": "dedb92aaf99213f2154d"
+  },
   {
     "id": "llave-del-campamento",
     "fecha": "2026-12-12",
@@ -411,7 +424,7 @@ const etapas = [
     [
       [
         "Explorar el valle",
-        "Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer manadas por sus aullidos. En el puesto P24-B puedes recuperar piezas con la llave inglesa.",
+        "Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer manadas por sus aullidos. En el puesto P24-B puedes encontrar la llave inglesa y recuperar piezas del generador.",
         "valle",
         "exploracion"
       ],
