@@ -1,8 +1,23 @@
-const revision = "428b6b3b-da25-4c77-a2e3-8263aebc5f6c";
+const revision = "548b05cc-745c-4c07-a832-49d5bcd40e8a";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "del-diario-al-taller",
+    "fecha": "2026-12-12",
+    "tipo": "Supervivencia",
+    "foto": "refugio",
+    "titulo": "¿Qué te falta para cerrar el refugio?",
+    "resumen": "Abre la guía con J, busca la escotilla con B y revisa los materiales antes de fabricar.",
+    "texto": [
+      "Si ya reuniste las ramas y las piedras, la guía del primer refugio reconoce tu avance. Puedes volver a leer los pasos en el diario. Las recompensas que recibiste quedan registradas al guardar.",
+      "Pulsa B para buscar una pieza por nombre o categoría. Si te faltan cuerdas o tablas y tienes con qué hacerlas, la fabricación asistida te muestra los pasos y el coste antes de que confirmes. Puedes incluir los materiales de tus cajas a cuatro metros o menos.",
+      "Al volver de explorar, usa Guardar iguales para dejar en la caja los materiales que ya contiene sin tocar la barra rápida. También puedes activar el orden automático de la mochila al recoger objetos.",
+      "Si se corta la luz, consulta en el centro de control cuántos vatios faltan y revisa el consumo del circuito. Para atender una fuga de aire, puedes marcar la grieta y seguir la indicación hasta encontrarla."
+    ],
+    "firma": "bcccb1996e0c4de7313e"
+  },
   {
     "id": "primeros-pasos-bajo-tierra",
     "fecha": "2026-12-12",
@@ -444,7 +459,7 @@ const etapas = [
       ],
       [
         "Excavar y reforzar",
-        "Excava salas, conecta los pisos con escaleras y coloca muebles sin herramientas. Usa el martillo para reforzar paredes y blindar tabiques.",
+        "Excava salas y conecta pisos con escaleras. Usa B para buscar y colocar piezas. El martillo sirve para reforzar paredes y blindar tabiques.",
         "base",
         "excavacion"
       ],
@@ -474,7 +489,7 @@ const etapas = [
       ],
       [
         "Centro de control",
-        "Consulta las reservas, el plano y la cámara de la entrada. Da prioridad a los equipos esenciales de cada circuito y conserva tus ajustes al guardar.",
+        "Consulta el plano, las reservas y la cámara de entrada. Revisa el consumo de los circuitos, da prioridad a los equipos esenciales y localiza grietas o filtros.",
         "base",
         "centro-de-control"
       ],
@@ -495,6 +510,12 @@ const etapas = [
         "Minería por profundidad, cinco máquinas con mecanismos animados y avisos de avería, y control automático de energía, puertas y luces.",
         "base",
         "industria"
+      ],
+      [
+        "Fabricación y almacén",
+        "Prepara componentes al fabricar, revisa el coste y elige si quieres usar cajas cercanas. Guarda materiales iguales sin vaciar la barra rápida.",
+        "base",
+        "taller-y-almacen"
       ]
     ]
   ],
@@ -504,7 +525,7 @@ const etapas = [
     [
       [
         "El primer refugio",
-        "Seguimos probando el recorrido desde el accidente hasta la primera tormenta. La radio señala el objetivo inicial y la guía explica cómo colocar la mesa y la escotilla con N.",
+        "La guía de J reconoce los pasos completados y guarda tus recompensas. Seguimos probando el recorrido desde el accidente hasta superar la primera tormenta.",
         "valle",
         "primer-refugio"
       ],
