@@ -1,8 +1,22 @@
-const revision = "2583f224-2908-4b5b-a183-741fb1cf0b16";
+const revision = "c9b68339-a71b-4530-9347-20ff7716a71c";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "dos-objetivos-una-radio",
+    "fecha": "2026-12-13",
+    "tipo": "Historia",
+    "foto": "molinos",
+    "titulo": "La radio ya no oculta tu misión",
+    "resumen": "Puedes seguir buscando agua mientras escuchas la llamada de HELIOS-7. La misión principal queda a la vista y la pista de radio aparece justo debajo.",
+    "texto": [
+      "Después de la primera tormenta, lee las dos pistas antes de salir. Si prefieres quedarte en el refugio, la misión del agua te indica a qué profundidad abrir una galería lateral. La llamada sigue ahí para cuando decidas explorar.",
+      "Si guardas dentro del segundo nivel de HELIOS-7, al continuar vuelves al lugar donde te quedaste. También conservas la tarjeta de supervisión si mueres durante la expedición.",
+      "Al terminar el primer capítulo, elige «Seguir jugando» para volver al valle con tu partida. Puedes ampliar el búnker o abrir el diario con J y retomar las misiones secundarias. El recorrido completo del capítulo sigue en pruebas."
+    ],
+    "firma": "7e520dc1cc5eea20ec2b"
+  },
   {
     "id": "dos-minutos-de-aire",
     "fecha": "2026-12-13",
@@ -589,6 +603,12 @@ const etapas = [
         "El prototipo local comparte el inicio de la partida, la hora y el movimiento de los dos jugadores.",
         "coop",
         "red-local"
+      ],
+      [
+        "El misterio de HELIOS",
+        "Sigue las pistas de radio junto a la misión principal y retoma tu partida dentro de HELIOS-7. El primer capítulo tiene un cierre que te permite seguir explorando el valle.",
+        "helios",
+        "misterio-helios"
       ]
     ]
   ],
@@ -601,12 +621,6 @@ const etapas = [
         "Queremos abrir más caminos y dar motivos para explorar los edificios abandonados.",
         "valle",
         "rutas"
-      ],
-      [
-        "El misterio de HELIOS",
-        "Queremos ampliar la historia con mensajes de radio y registros en las instalaciones subterráneas.",
-        "helios",
-        "misterio-helios"
       ],
       [
         "Un mundo compartido",
