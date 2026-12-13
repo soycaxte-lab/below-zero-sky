@@ -1,8 +1,22 @@
-const revision = "47f971e8-f162-41e8-8cb2-fd18332a6cad";
+const revision = "9bcf7e15-02e3-42e0-9f56-9c949cd4600a";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "maquinas-del-taller",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "El taller se enciende",
+    "resumen": "El brillo del horno, las chispas del banco y los pilotos de avería te dejan ver qué pasa en el taller mientras recorres el búnker.",
+    "texto": [
+      "Al poner en marcha la trituradora, los rodillos vibran y saltan chispas. El horno suelta vapor y tiñe el suelo de naranja. A su lado, el pistón de la prensa baja sobre el plato de metal.",
+      "En el banco electrónico puedes seguir el cabezal de soldadura entre los cajones y los instrumentos. El núcleo del fabricador HELIOS gira y proyecta luz turquesa mientras trabaja.",
+      "Si ves los pilotos rojos parpadear, la máquina necesita una reparación. Puedes consultar el desgaste desde el centro de control. Los equipos que ya tenías instalados conservan su lugar y sus pedidos."
+    ],
+    "firma": "8117d8c87bc47394f174"
+  },
   {
     "id": "industria-del-refugio",
     "fecha": "2026-12-12",
@@ -437,7 +451,7 @@ const etapas = [
       ],
       [
         "Industria del refugio",
-        "Minería por profundidad, cinco máquinas con desgaste y reglas de energía, puertas y luces desde el centro de control.",
+        "Minería por profundidad, cinco máquinas con mecanismos animados y avisos de avería, y control automático de energía, puertas y luces.",
         "base",
         "industria"
       ]
