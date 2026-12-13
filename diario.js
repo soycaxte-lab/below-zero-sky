@@ -1,8 +1,22 @@
-const revision = "c9b68339-a71b-4530-9347-20ff7716a71c";
+const revision = "4ab7fcf0-0c6c-43b0-a40c-0b4c33de17e9";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "doce-piedras-junto-al-avion",
+    "fecha": "2026-12-13",
+    "tipo": "Supervivencia",
+    "foto": "vuelo",
+    "titulo": "Doce piedras junto al avión",
+    "resumen": "En una partida nueva, busca seis montones de dos piedras cerca de los restos del vuelo 72. Si reservas cuatro para la pala y ocho para la mesa de trabajo, tienes justo las que pide la guía.",
+    "texto": [
+      "Tienes el primer día y la primera noche para orientarte antes de que aparezcan osos y lobos. A partir del amanecer del segundo día, vuelve a prestar atención a los aullidos.",
+      "Para reunir madera, fíjate también en los troncos caídos y los tocones. Un golpe de hacha en un tronco caído da cinco unidades de madera en vez de una a mano. El pico ofrece la misma ventaja en las rocas del bosque. Incluso puedes recoger ramas y piedras sueltas de un golpe.",
+      "Cuando termines el primer refugio, la misión del agua empezará en unos segundos. Ya puedes aprovechar el tiempo antes de la primera tormenta para excavar una galería lateral a seis metros de profundidad o más."
+    ],
+    "firma": "39e3e2631c0b8962701e"
+  },
   {
     "id": "dos-objetivos-una-radio",
     "fecha": "2026-12-13",
@@ -540,7 +554,7 @@ const etapas = [
       ],
       [
         "Agua potable sin electricidad",
-        "Sigue el aviso de la radio después de la primera tormenta. Busca agua en profundidad y conecta una bomba manual, un depósito y un filtro para poder beberla.",
+        "La misión del agua empieza al terminar el primer refugio. Cava hacia los lados a seis metros de profundidad o más y conecta una bomba manual, un depósito y un filtro para obtener agua potable.",
         "base",
         "agua-potable"
       ],
@@ -582,7 +596,7 @@ const etapas = [
       ],
       [
         "El primer refugio",
-        "Sigue los ocho pasos del diario con J y conserva tus recompensas al guardar. Recibe avisos de hambre y sed. Si reapareces a la intemperie en plena tormenta, dispones de dos minutos de aire de reserva.",
+        "En partidas nuevas hay doce piedras cerca del avión. Sigue los ocho pasos de la guía con J y aprovecha los troncos y tocones antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
         "valle",
         "primer-refugio"
       ]
