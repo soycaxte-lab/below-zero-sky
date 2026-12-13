@@ -250,3 +250,12 @@ document.addEventListener('click',async e=>{
   t.innerHTML=icon('Check')+'Texto copiado';setTimeout(()=>t.innerHTML=icon('Copy')+'Copiar texto',1800);
  }
 });
+
+const coopToggle=$('#coop-toggle'), coopGuide=$('#coop-guide');
+function mostrarGuiaCoop(abierta){
+ coopToggle.setAttribute('aria-expanded',String(abierta));
+ coopGuide.hidden=!abierta;
+}
+coopToggle.addEventListener('click',()=>mostrarGuiaCoop(coopGuide.hidden));
+if(location.hash==='#coop') mostrarGuiaCoop(true);
+window.addEventListener('hashchange',()=>{if(location.hash==='#coop') mostrarGuiaCoop(true)});
