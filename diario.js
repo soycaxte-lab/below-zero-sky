@@ -1,8 +1,22 @@
-const revision = "09db1379-0e94-4e79-923b-a6c08aafde30";
+const revision = "73eb52b8-e2c4-4a9d-8152-5c12ae12f0a4";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "cuando-se-para-la-trituradora",
+    "fecha": "2026-12-13",
+    "tipo": "Taller",
+    "foto": "generadores",
+    "titulo": "Cuando se para la trituradora",
+    "resumen": "Si la trituradora pide más energía de la que tienes, la batería puede seguir cargándose. Cuando reúne suficiente energía, la máquina retoma el pedido por su cuenta.",
+    "texto": [
+      "En una prueba pusimos a trabajar una trituradora que pedía diez veces la potencia del generador. Antes, ese pedido bloqueaba la carga de la batería. Esta vez la batería acumuló energía durante la pausa y la trituradora pudo terminar la tanda sin más interrupciones.",
+      "Para ahorrar combustible, apaga el generador con E o desde el centro de control. Si lo apagas durante una emergencia, la misma alerta ya no vuelve a encenderlo. Puedes arrancarlo a mano y la regla automática seguirá disponible para la próxima emergencia.",
+      "¿Vas a fabricar una placa de metal? Fija la receta antes de salir. Si eliges reciclar, verás dos piezas de chatarra en la lista. Si eliges fundir, verás tres unidades de mineral de hierro y una de carbón."
+    ],
+    "firma": "529d1886137d03fe5039"
+  },
   {
     "id": "siete-piedras-en-la-mochila",
     "fecha": "2026-12-13",
@@ -568,7 +582,7 @@ const etapas = [
       ],
       [
         "Aire y energía",
-        "Alimenta el refugio con generadores y baterías. Ajusta la ventilación y los filtros para que el humo no se acumule bajo tierra.",
+        "Controla la ventilación y los filtros. El generador respeta el apagado manual y las baterías pueden seguir cargándose si falta potencia para el taller. Las máquinas reanudan el trabajo cuando hay energía suficiente.",
         "base",
         "suministros"
       ],
@@ -610,7 +624,7 @@ const etapas = [
       ],
       [
         "Fabricación y almacén",
-        "Prepara componentes al fabricar, revisa el coste y elige si quieres usar cajas cercanas. Guarda materiales iguales sin vaciar la barra rápida.",
+        "Fija la receta que prefieras y sigue sus ingredientes, incluso si hay varias formas de fabricar la misma pieza. Prepara componentes, usa materiales de cajas cercanas y guarda objetos iguales sin vaciar la barra rápida.",
         "base",
         "taller-y-almacen"
       ],
