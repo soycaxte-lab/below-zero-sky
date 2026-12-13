@@ -1,8 +1,23 @@
-const revision = "fde65c81-23ba-430a-b2e2-50395e485190";
+const revision = "89681efd-f1c7-4ead-b0ab-df974441ab6f";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "del-frigorifico-al-huerto",
+    "fecha": "2026-12-13",
+    "tipo": "Fabricación",
+    "foto": "cultivo",
+    "titulo": "Una nevera vieja puede regar tu huerto",
+    "resumen": "Los tres trozos de plástico de una nevera alcanzan para fabricar un tubo de riego. Con él, la jardinera puede quedar al doble de distancia del depósito.",
+    "texto": [
+      "En las casas del pueblo hay 21 aparatos más que puedes desmontar con la llave inglesa. Busca neveras, lavadoras, microondas, radios y lámparas de noche. Apunta al aparato para ver qué puedes recuperar, mantén pulsado el botón izquierdo y recoge las piezas con E. Los televisores de tubo también estrenan aspecto.",
+      "Lleva el plástico a la mesa de trabajo. Si ya usas el riego automático, fabrica el tubo, equípalo y pulsa E frente a la jardinera. El alcance de la conexión pasa de cinco a diez metros sin tener que mover el depósito.",
+      "¿Hay una fuga en el búnker? Con dos trozos de plástico y una fibra puedes fabricar un sellador que te da dos minutos para buscar tablas. Con los mismos materiales puedes elegir hacer cinta aislante para reparar máquinas.",
+      "Las otras dos recetas te permiten llevar cinco litros de agua en un bidón o guardar suministros en una caja estanca de doce espacios. El bidón conserva el agua tal como la recogiste. Si sale del río, sigue sin tratar."
+    ],
+    "firma": "d79a11eac904ec162391"
+  },
   {
     "id": "del-televisor-al-circuito",
     "fecha": "2026-12-12",
@@ -533,7 +548,7 @@ const etapas = [
       ],
       [
         "Reciclaje en el pueblo",
-        "Desmonta televisores con la llave inglesa para recuperar plástico y piezas electrónicas. En la mesa de trabajo puedes reciclar botellas vacías y fabricar cables con plástico y chatarra.",
+        "Desmonta seis tipos de aparatos con la llave inglesa y recicla botellas vacías. Usa el plástico para fabricar cables, cinta aislante, sellador, tubos de riego, bidones y cajas estancas.",
         "valle",
         "reciclaje-domestico"
       ]
