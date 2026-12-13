@@ -1,8 +1,22 @@
-const revision = "9bcf7e15-02e3-42e0-9f56-9c949cd4600a";
+const revision = "94200757-e33d-4b39-8bea-07d75baf1c33";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "llave-del-campamento",
+    "fecha": "2026-12-12",
+    "tipo": "Mundo",
+    "foto": "puesto",
+    "titulo": "Seis giros en el puesto P24-B",
+    "resumen": "Para desmontar el generador averiado del campamento ahora necesitas la llave inglesa. Puedes fabricarla desde el primer nivel.",
+    "texto": [
+      "Lleva dos placas de metal a la mesa de trabajo. Con la misma llave que usas para conectar equipos y ajustar el molino puedes recuperar piezas en el campamento.",
+      "Apunta al generador y mantén el clic izquierdo. Cada giro completo cuenta. Si apartas la mirada o cambias de herramienta, conservas los giros que ya terminaste.",
+      "Al terminar el sexto giro, recoge un circuito y tres unidades de chatarra con E. El hacha sigue sirviendo para desmantelar los muebles."
+    ],
+    "firma": "df540d5ff624eb7114e6"
+  },
   {
     "id": "maquinas-del-taller",
     "fecha": "2026-12-12",
@@ -397,7 +411,7 @@ const etapas = [
     [
       [
         "Explorar el valle",
-        "Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer a una manada por sus aullidos.",
+        "Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer manadas por sus aullidos. En el puesto P24-B puedes recuperar piezas con la llave inglesa.",
         "valle",
         "exploracion"
       ],
