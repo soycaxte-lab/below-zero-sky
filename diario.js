@@ -1,8 +1,21 @@
-const revision = "16b6e7a8-6fb2-4b04-8fcb-ae532405d277";
+const revision = "09db1379-0e94-4e79-923b-a6c08aafde30";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "siete-piedras-en-la-mochila",
+    "fecha": "2026-12-13",
+    "tipo": "Cooperativo local",
+    "foto": "equipo",
+    "titulo": "Volver a la partida con las siete piedras",
+    "resumen": "¿Qué pasa si recoges materiales y vuelves a unirte a la partida antes del siguiente autoguardado? Probamos ese momento desde el lado del invitado.",
+    "texto": [
+      "Antes, al volver a entrar, la mochila podía quedar como estaba en el último autoguardado. Ahora el juego guarda lo que lleva el invitado justo antes de volver a cargar el mundo del anfitrión.",
+      "En una prueba local simulamos el regreso con siete piedras recién recogidas. El invitado apareció junto al anfitrión con las siete en la mochila. El cooperativo sigue en pruebas. Queda comprobar este caso entre dos equipos."
+    ],
+    "firma": "1c36f8659ec88473f032"
+  },
   {
     "id": "volver-por-tus-cosas",
     "fecha": "2026-12-13",
@@ -627,7 +640,7 @@ const etapas = [
       ],
       [
         "Dos en la misma red",
-        "El prototipo local comparte el inicio de la partida, la hora y el movimiento de los dos jugadores.",
+        "El prototipo comparte el inicio de la partida, la hora y el movimiento. En una prueba local de reingreso, el invitado volvió junto al anfitrión con los materiales recogidos desde el último autoguardado.",
         "coop",
         "red-local"
       ],
