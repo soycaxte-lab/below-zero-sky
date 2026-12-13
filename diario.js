@@ -1,8 +1,22 @@
-const revision = "73eb52b8-e2c4-4a9d-8152-5c12ae12f0a4";
+const revision = "749437f1-1717-4893-94c7-25bc8d3dae66";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "unirse-con-direccion",
+    "fecha": "2026-12-13",
+    "tipo": "Cooperativo",
+    "foto": "puesto",
+    "titulo": "Otra forma de entrar a la partida de un amigo",
+    "resumen": "El menú «Jugar de a dos» permite escribir la dirección del anfitrión. Es el primer paso para jugar desde redes distintas y sigue en pruebas.",
+    "texto": [
+      "En la misma Wi-Fi puedes seguir usando «Unirme (misma Wi-Fi)». Para la nueva opción, abre el menú con Esc, elige «Jugar de a dos» y escribe la dirección que te pase tu amigo. Pulsa «Unirme con esa dirección». El juego recuerda la última que usaste.",
+      "Si falta parte de la dirección, no hay una partida abierta o las versiones del juego son distintas, el menú te explica qué ocurre. Si se corta la conexión, el anfitrión puede seguir jugando mientras vuelves a entrar.",
+      "En la prueba, el invitado apareció al lado del anfitrión y ambos veían la misma hora. Simulamos al segundo jugador en una sola computadora. Falta comprobar la conexión entre dos equipos en redes distintas."
+    ],
+    "firma": "5c7409a66eacbbf5cebc"
+  },
   {
     "id": "cuando-se-para-la-trituradora",
     "fecha": "2026-12-13",
@@ -663,6 +677,12 @@ const etapas = [
         "Sigue las pistas de radio junto a la misión principal y retoma tu partida dentro de HELIOS-7. El primer capítulo tiene un cierre que te permite seguir explorando el valle.",
         "helios",
         "misterio-helios"
+      ],
+      [
+        "Partidas por internet",
+        "El invitado puede escribir la dirección del anfitrión para unirse. Probamos la conexión y el regreso tras un corte con un segundo jugador simulado. Falta probarlo en dos computadoras desde redes distintas.",
+        "coop",
+        "internet"
       ]
     ]
   ],
@@ -681,12 +701,6 @@ const etapas = [
         "Queda por sincronizar los cambios que hace cada jugador para que ambos vean el mismo refugio.",
         "coop",
         "mundo-compartido"
-      ],
-      [
-        "Partidas por internet",
-        "La meta es poder jugar juntos desde redes distintas. Todavía no hay fecha confirmada.",
-        "coop",
-        "internet"
       ]
     ]
   ]
