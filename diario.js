@@ -1,8 +1,22 @@
-const revision = "89681efd-f1c7-4ead-b0ab-df974441ab6f";
+const revision = "2583f224-2908-4b5b-a183-741fb1cf0b16";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "dos-minutos-de-aire",
+    "fecha": "2026-12-13",
+    "tipo": "Supervivencia",
+    "foto": "vuelo",
+    "titulo": "Dos minutos para volver a cubierto",
+    "resumen": "Si reapareces al aire libre en plena tormenta, tienes dos minutos de aire de reserva para regresar al refugio. Elige la ruta más corta y cierra la escotilla al entrar.",
+    "texto": [
+      "El aire de reserva te protege del aire tóxico mientras buscas cobijo. El aviso aparece al reaparecer y te indica cuánto tiempo tienes. Si sales del búnker por tu cuenta durante la tormenta, esa salida no te da una reserva nueva.",
+      "También puedes anticiparte al hambre y la sed. Cuando alguna de las dos barras baja del 25 %, aparece un aviso en pantalla. Si se vacía, otro mensaje te explica por qué estás perdiendo vida.",
+      "Si llenas la mochila mientras reúnes madera, piedra o carbón, mira a tus pies. Lo que no cabe queda en el suelo. Puedes hacer espacio y recogerlo antes de volver a casa."
+    ],
+    "firma": "d105e51cd1f013dc2a6f"
+  },
   {
     "id": "del-frigorifico-al-huerto",
     "fecha": "2026-12-13",
@@ -551,6 +565,12 @@ const etapas = [
         "Desmonta seis tipos de aparatos con la llave inglesa y recicla botellas vacías. Usa el plástico para fabricar cables, cinta aislante, sellador, tubos de riego, bidones y cajas estancas.",
         "valle",
         "reciclaje-domestico"
+      ],
+      [
+        "El primer refugio",
+        "Sigue los ocho pasos del diario con J y conserva tus recompensas al guardar. Recibe avisos de hambre y sed. Si reapareces a la intemperie en plena tormenta, dispones de dos minutos de aire de reserva.",
+        "valle",
+        "primer-refugio"
       ]
     ]
   ],
@@ -558,12 +578,6 @@ const etapas = [
     "En pruebas",
     "CircleDot",
     [
-      [
-        "El primer refugio",
-        "La guía de J reconoce los pasos completados y guarda tus recompensas. Seguimos probando el recorrido desde el accidente hasta superar la primera tormenta.",
-        "valle",
-        "primer-refugio"
-      ],
       [
         "Bases de varios pisos",
         "Medimos cuánto aguantan las baterías y los filtros, y comprobamos que las conexiones se conserven al cargar la partida.",
