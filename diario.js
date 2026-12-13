@@ -1,8 +1,23 @@
-const revision = "749437f1-1717-4893-94c7-25bc8d3dae66";
+const revision = "f6b5cfb1-fd4f-44c9-8552-2ce33da66793";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "un-refugio-entre-dos",
+    "fecha": "2026-12-13",
+    "tipo": "Cooperativo",
+    "foto": "refugio",
+    "titulo": "Un refugio entre dos",
+    "resumen": "Tú cavas una galería y tu compañero tiende el cable para iluminarla. En las pruebas de cooperativo, los dos ven los cambios del búnker y pueden repartirse el trabajo.",
+    "texto": [
+      "Si sales a buscar madera mientras tu compañero se queda bajo tierra, puedes dejarle los materiales en una caja. Los dos ven lo que queda dentro. Cada uno conserva su propia mochila y su salud.",
+      "Si tu compañero cosecha un arbusto, tendrás que esperar a que vuelva a dar fruto. Al guardar la partida, se conserva el tiempo que falta para la próxima cosecha. También se guarda cuántas piedras dejaste en el suelo si solo te cabía parte de un montón en la mochila.",
+      "También probamos a reparar la red de HELIOS‑7 entre dos. El invitado instaló los repuestos y el anfitrión terminó los ajustes. Los dos vieron encenderse las luces blancas y cada uno pudo recargar su batería. La recompensa de la misión se entregó una sola vez.",
+      "Conectamos a los dos jugadores desde una misma computadora. Aún falta probarlo entre dos equipos. Los animales y las marcas personales del mapa siguen siendo independientes."
+    ],
+    "firma": "1e717871999b71e08ffa"
+  },
   {
     "id": "unirse-con-direccion",
     "fecha": "2026-12-13",
@@ -683,6 +698,12 @@ const etapas = [
         "El invitado puede escribir la dirección del anfitrión para unirse. Probamos la conexión y el regreso tras un corte con un segundo jugador simulado. Falta probarlo en dos computadoras desde redes distintas.",
         "coop",
         "internet"
+      ],
+      [
+        "Un mundo compartido",
+        "Los dos jugadores ven las galerías, las puertas, los cables y el contenido de las cajas. También comparten la tormenta y pueden colaborar en la reparación de HELIOS‑7. La mochila y la salud son individuales.",
+        "coop",
+        "mundo-compartido"
       ]
     ]
   ],
@@ -695,12 +716,6 @@ const etapas = [
         "Queremos abrir más caminos y dar motivos para explorar los edificios abandonados.",
         "valle",
         "rutas"
-      ],
-      [
-        "Un mundo compartido",
-        "Queda por sincronizar los cambios que hace cada jugador para que ambos vean el mismo refugio.",
-        "coop",
-        "mundo-compartido"
       ]
     ]
   ]
