@@ -1,8 +1,21 @@
-const revision = "4ab7fcf0-0c6c-43b0-a40c-0b4c33de17e9";
+const revision = "16b6e7a8-6fb2-4b04-8fcb-ae532405d277";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "volver-por-tus-cosas",
+    "fecha": "2026-12-13",
+    "tipo": "Exploración",
+    "foto": "equipo",
+    "titulo": "Cómo volver por tus cosas",
+    "resumen": "Si mueres durante una expedición, abre el mapa con M al reaparecer. La marca «Tus cosas» señala dónde quedaron los objetos que perdiste.",
+    "texto": [
+      "Imagina que vuelves del bosque con madera y un hacha gastada. Si caes por el camino, podrás regresar al lugar y recoger las dos cosas del suelo. El hacha conserva el desgaste que tenía.",
+      "Al acercarte al lugar, la marca desaparece. Mira a tus pies y recoge los objetos antes de seguir. Si has caído en distintos puntos del valle, el mapa recuerda hasta tres lugares a la vez."
+    ],
+    "firma": "15867149b650f86ec2f6"
+  },
   {
     "id": "doce-piedras-junto-al-avion",
     "fecha": "2026-12-13",
@@ -524,7 +537,7 @@ const etapas = [
     [
       [
         "Explorar el valle",
-        "Desde los restos del vuelo 72 puedes seguir la misión en el mapa, marcar rutas y reconocer manadas por sus aullidos. En el puesto P24-B puedes encontrar la llave inglesa y recuperar piezas del generador.",
+        "Sigue la misión en el mapa, marca rutas y escucha los aullidos para reconocer manadas. En el puesto P24-B puedes recuperar piezas del generador con la llave inglesa. Si mueres, abre el mapa con M y busca «Tus cosas» para recuperar lo perdido.",
         "valle",
         "exploracion"
       ],
