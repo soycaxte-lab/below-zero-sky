@@ -1,8 +1,22 @@
-const revision = "43f0dcda-24d1-4bf6-96fc-fa623dbe274f";
+const revision = "428b6b3b-da25-4c77-a2e3-8263aebc5f6c";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "primeros-pasos-bajo-tierra",
+    "fecha": "2026-12-12",
+    "tipo": "Construcción",
+    "foto": "refugio",
+    "titulo": "De la primera alerta a la mesa de trabajo",
+    "resumen": "La radio te indica dónde refugiarte y ya puedes colocar la mesa sin fabricar antes un martillo.",
+    "texto": [
+      "La primera transmisión te pide construir bajo tierra. Las alertas de tormenta aparecen en naranja. Cuando recuperas un plano, tienes diez segundos para leer el aviso. Si llega una alerta, el mensaje vuelve después con el tiempo que te quedaba.",
+      "Con la mesa en la mochila, pulsa N para elegirla, Q para girarla y clic izquierdo para colocarla. El clic derecho cancela la vista previa. También puedes elegir la escotilla con N.",
+      "Reserva el martillo para reforzar paredes y blindar tabiques con R. Para reparar un generador o una máquina con desgaste, equipa la llave inglesa y pulsa E con los materiales necesarios."
+    ],
+    "firma": "4ac99d7d3eea2cdbde84"
+  },
   {
     "id": "herramientas-del-puesto",
     "fecha": "2026-12-12",
@@ -430,7 +444,7 @@ const etapas = [
       ],
       [
         "Excavar y reforzar",
-        "Usa la pala para abrir salas. Coloca vigas, refuerza las paredes y conecta los pisos con escaleras.",
+        "Excava salas, conecta los pisos con escaleras y coloca muebles sin herramientas. Usa el martillo para reforzar paredes y blindar tabiques.",
         "base",
         "excavacion"
       ],
@@ -472,7 +486,7 @@ const etapas = [
       ],
       [
         "Investigación y tecnología",
-        "Explora instalaciones, recupera planos y estudia componentes para avanzar por cinco rangos, desde Superviviente hasta Especialista HELIOS.",
+        "Recupera planos y estudia componentes para avanzar por cinco rangos. Los avisos de investigación duran diez segundos y te indican dónde consultar tu progreso.",
         "base",
         "tecnologia"
       ],
@@ -490,7 +504,7 @@ const etapas = [
     [
       [
         "El primer refugio",
-        "Estamos probando el recorrido desde el accidente hasta la primera tormenta, sin atajos de desarrollo.",
+        "Seguimos probando el recorrido desde el accidente hasta la primera tormenta. La radio señala el objetivo inicial y la guía explica cómo colocar la mesa y la escotilla con N.",
         "valle",
         "primer-refugio"
       ],
