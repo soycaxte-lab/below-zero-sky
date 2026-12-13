@@ -1,8 +1,22 @@
-const revision = "548b05cc-745c-4c07-a832-49d5bcd40e8a";
+const revision = "fde65c81-23ba-430a-b2e2-50395e485190";
 
 const version = "0.1.0";
 
 const entradas = [
+  {
+    "id": "del-televisor-al-circuito",
+    "fecha": "2026-12-12",
+    "tipo": "Exploración",
+    "foto": "casa",
+    "titulo": "Del televisor al circuito",
+    "resumen": "En los dormitorios del pueblo hay algo más que cajones. Lleva la llave inglesa y busca un televisor de tubo.",
+    "texto": [
+      "Siete dormitorios estrenan cómodas y mesitas de noche. Puedes seguir revisando sus cajones con E. Si encuentras un televisor, equipa la llave inglesa y mantén pulsado el clic izquierdo para desmontarlo.",
+      "Recoge las dos piezas electrónicas y los dos trozos de plástico que quedan sobre la cómoda. Si guardas la partida antes de recogerlos, seguirán allí cuando vuelvas.",
+      "En la mesa de trabajo, combina un plástico con una chatarra para hacer un cable. Con ese cable y las dos piezas electrónicas puedes fabricar un circuito. También puedes reciclar una botella vacía para obtener plástico. La fabricación asistida deja esa decisión en tus manos."
+    ],
+    "firma": "9428610c139027e83368"
+  },
   {
     "id": "del-diario-al-taller",
     "fecha": "2026-12-12",
@@ -516,6 +530,12 @@ const etapas = [
         "Prepara componentes al fabricar, revisa el coste y elige si quieres usar cajas cercanas. Guarda materiales iguales sin vaciar la barra rápida.",
         "base",
         "taller-y-almacen"
+      ],
+      [
+        "Reciclaje en el pueblo",
+        "Desmonta televisores con la llave inglesa para recuperar plástico y piezas electrónicas. En la mesa de trabajo puedes reciclar botellas vacías y fabricar cables con plástico y chatarra.",
+        "valle",
+        "reciclaje-domestico"
       ]
     ]
   ],
