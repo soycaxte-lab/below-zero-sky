@@ -1,8 +1,22 @@
-const revision = "2632fd9b-88f5-4fe8-9c32-e55c957f350a";
+const revision = "38c1ccb3-e463-408d-a279-70c7c47db463";
 
 const version = "0.1.1";
 
 const entradas = [
+  {
+    "id": "primera-llave-inglesa",
+    "fecha": "2026-12-14",
+    "tipo": "Supervivencia",
+    "foto": "puesto",
+    "titulo": "Encontraste una llave inglesa. ¿Y ahora qué?",
+    "resumen": "La primera vez que consigues una herramienta, aparece una pista debajo de tus objetivos. Pulsa F1 para ver cómo se usa en tres pasos con imágenes del juego.",
+    "texto": [
+      "Si encuentras la llave en el campamento, prueba a equiparla y apuntar al generador averiado. Mantén el clic izquierdo para desmontarlo y pulsa E para recoger las piezas. La misma ficha te enseña a conectar aparatos cuando vuelvas al búnker.",
+      "En la versión en desarrollo, el aviso dura 12 segundos y puedes seguir jugando mientras lo lees. Si lo dejas pasar, abre el diario con J y elige Guía de supervivencia. Allí encontrarás Primeros pasos y las fichas de la llave inglesa, el martillo, la pala, el hacha y el pico.",
+      "La partida recuerda qué avisos viste. Si cambias tu pala de piedra por una de metal, ya conoces el manejo y la pista no se repite. En la esquina superior izquierda, los títulos azules y las viñetas separan cada tarea de los contadores de materiales."
+    ],
+    "firma": "733b8499cf8367a26050"
+  },
   {
     "id": "que-lata-abrir",
     "fecha": "2026-12-14",
@@ -706,7 +720,7 @@ const etapas = [
       ],
       [
         "El primer refugio",
-        "Sigue los ocho pasos de la guía con J. El panel muestra cuánto llevas de cada material y marca en verde lo que ya reuniste. En partidas nuevas hay doce piedras junto al avión. Aprovecha los troncos y tocones antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
+        "Sigue los pasos del refugio con J. Al conseguir una herramienta, pulsa F1 para ver cómo usarla en tres pasos ilustrados. Los contadores marcan en verde los materiales reunidos. Busca las doce piedras junto al avión antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
         "valle",
         "primer-refugio"
       ],
