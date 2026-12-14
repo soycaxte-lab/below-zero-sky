@@ -1,6 +1,6 @@
-const revision = "81ed25b7-6a8a-44b8-8aab-11b8c7b8a735";
+const revision = "c8e17052-1b39-4593-ac53-3434c7596216";
 
-const version = "0.1.1";
+const version = "0.1.2";
 
 const entradas = [
   {
@@ -847,6 +847,6 @@ const guia = [
   [
     "Radio",
     "¿Cuándo se podrá jugar?",
-    "La prueba 0.1.1 para Windows de 64 bits es privada y se distribuye por invitación a través de itch.io. El cooperativo para dos jugadores es experimental. Todavía no hay fecha para una versión pública."
+    "La prueba 0.1.2 para Windows de 64 bits es privada y se distribuye por invitación a través de itch.io. El cooperativo para dos jugadores es experimental. Todavía no hay fecha para una versión pública."
   ]
 ];
