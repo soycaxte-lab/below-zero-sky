@@ -1,8 +1,22 @@
-const revision = "de0bc629-f05f-4256-8222-1d355376bacd";
+const revision = "2632fd9b-88f5-4fe8-9c32-e55c957f350a";
 
 const version = "0.1.1";
 
 const entradas = [
+  {
+    "id": "que-lata-abrir",
+    "fecha": "2026-12-14",
+    "tipo": "Supervivencia",
+    "foto": "gasolinera",
+    "titulo": "¿Qué lata abres primero?",
+    "resumen": "La pasta al tomate, la sopa de pollo y las lentejas guisadas se suman a los frijoles de El Valle. Las cuatro latas pesan lo mismo, pero dos también te devuelven vida.",
+    "texto": [
+      "Imagina que vuelves de explorar con hambre y poca agua. Si llevas una sopa de pollo, es un buen momento para abrirla. Recuperas 25 puntos de hidratación, 20 de saciedad y 8 de vida.",
+      "Si llevas agua de sobra, las lentejas guisadas te dan 30 puntos de saciedad y 5 de vida. Y si lo que quieres es llenar el estómago, la pasta al tomate aporta 45 puntos de saciedad, diez más que los frijoles.",
+      "En la versión en desarrollo, cada variedad tiene su propia etiqueta. Encontrarás las nuevas conservas en las mismas cajas donde antes salían frijoles, con la misma probabilidad de encontrar comida en lata."
+    ],
+    "firma": "dbfa780c8bef912603eb"
+  },
   {
     "id": "frijoles-de-el-valle",
     "fecha": "2026-12-14",
@@ -698,7 +712,7 @@ const etapas = [
       ],
       [
         "Conservas en primera persona",
-        "Distingue las latas llenas de las vacías por la tapa y el icono de la mochila. Come los frijoles con cuchara cuando tengas hambre y recicla el envase en la mesa de trabajo.",
+        "Reconoce los frijoles, la pasta, la sopa y las lentejas por su etiqueta. Si tienes hambre y te falta vida, elige sopa o lentejas. Al terminar de comer con la cuchara, guarda la lata para reciclarla en la mesa de trabajo.",
         "valle",
         "conservas"
       ]
