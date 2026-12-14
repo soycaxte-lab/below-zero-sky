@@ -1,8 +1,22 @@
-const revision = "ac936bd5-609f-42a6-807e-405c65f19c08";
+const revision = "de0bc629-f05f-4256-8222-1d355376bacd";
 
 const version = "0.1.1";
 
 const entradas = [
+  {
+    "id": "frijoles-de-el-valle",
+    "fecha": "2026-12-14",
+    "tipo": "Supervivencia",
+    "foto": "puesto",
+    "titulo": "Frijoles de El Valle para el camino",
+    "resumen": "¿Te queda una ración o llevas una lata vacía? Ahora puedes distinguirlas de un vistazo, tanto en la mochila como en la mano.",
+    "texto": [
+      "En la versión en desarrollo, la lata de comida que encuentras al explorar lleva una etiqueta turquesa de El Valle. Al equiparla, el pulgar se apoya sobre la etiqueta y los demás dedos rodean el envase. Puedes ver la tapa mientras caminas.",
+      "Si tienes hambre, el personaje pasa la lata a la mano izquierda para abrirla y comer con la cuchara. Los frijoles recuperan 35 puntos de saciedad y 5 de hidratación. Si ya estás lleno, la lata se queda cerrada.",
+      "Al terminar, verás el envase abierto en la mano derecha. Guárdalo para convertirlo en chatarra en la mesa de trabajo."
+    ],
+    "firma": "8f0439ed712bc5da74cc"
+  },
   {
     "id": "cuanto-falta-para-la-pala",
     "fecha": "2026-12-14",
@@ -681,6 +695,12 @@ const etapas = [
         "Sigue los ocho pasos de la guía con J. El panel muestra cuánto llevas de cada material y marca en verde lo que ya reuniste. En partidas nuevas hay doce piedras junto al avión. Aprovecha los troncos y tocones antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
         "valle",
         "primer-refugio"
+      ],
+      [
+        "Conservas en primera persona",
+        "Distingue las latas llenas de las vacías por la tapa y el icono de la mochila. Come los frijoles con cuchara cuando tengas hambre y recicla el envase en la mesa de trabajo.",
+        "valle",
+        "conservas"
       ]
     ]
   ],
