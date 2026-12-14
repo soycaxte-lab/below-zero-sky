@@ -1,8 +1,22 @@
-const revision = "c8e17052-1b39-4593-ac53-3434c7596216";
+const revision = "296ac23a-fc6b-4cce-954a-ba25c5353ca0";
 
 const version = "0.1.2";
 
 const entradas = [
+  {
+    "id": "una-maleta-entre-dos",
+    "fecha": "2026-12-14",
+    "tipo": "Cooperativo",
+    "foto": "accidente",
+    "titulo": "¿Qué queda en la maleta de tu compañero?",
+    "resumen": "El invitado sacó parte del contenido de un maletín del vuelo 72. Cuando el anfitrión lo revisó, encontró solo lo que su compañero había dejado.",
+    "texto": [
+      "Antes de repartirnos el botín, comparamos el traje de tormenta que aparecía en el maletín. En ambas pantallas tenía un 43 % de desgaste. Así pueden decidir quién se lo lleva y si les conviene pedirle a Viktor que lo repare.",
+      "En Los Adaptados, cuando uno devuelve la corriente al mercado, los dos ven encenderse las luces. Los trueques, en cambio, se anotan en el cuaderno de quien hizo el intercambio.",
+      "Hicimos la prueba con dos copias del juego conectadas en un mismo PC. Queda comprobar en dos equipos qué ocurre si ambos abren la maleta a la vez y si el invitado vuelve a ver el mercado iluminado al reconectarse."
+    ],
+    "firma": "b863a33ccdccc1c0022d"
+  },
   {
     "id": "una-trucha-por-tres-semillas",
     "fecha": "2026-12-14",
@@ -796,7 +810,7 @@ const etapas = [
       ],
       [
         "Un mundo compartido",
-        "Los dos jugadores comparten galerías, puertas, cables, cajas y tormentas, y pueden colaborar en HELIOS‑7. La mochila y la salud son individuales. Falta comprobar entre dos equipos qué pasa si ambos abren la misma maleta del vuelo 72 a la vez o si uno se reconecta después de restaurar la luz del mercado.",
+        "Los dos comparten galerías, puertas, cables, cajas, tormentas y la red de HELIOS‑7. En una prueba local coincidieron el contenido de las maletas, el desgaste del traje y la luz del mercado. Cada jugador conserva su mochila, su salud y sus propios trueques. Queda probar en dos PC la apertura simultánea y la reconexión en la aldea.",
         "coop",
         "mundo-compartido"
       ],
