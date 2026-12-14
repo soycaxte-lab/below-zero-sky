@@ -1,8 +1,21 @@
-const revision = "3eb64f8b-1bc4-4070-9f90-fd838a904577";
+const revision = "ac936bd5-609f-42a6-807e-405c65f19c08";
 
 const version = "0.1.1";
 
 const entradas = [
+  {
+    "id": "cuanto-falta-para-la-pala",
+    "fecha": "2026-12-14",
+    "tipo": "Supervivencia",
+    "foto": "vuelo",
+    "titulo": "¿Qué te falta para fabricar la pala?",
+    "resumen": "Llevas tres unidades de madera y necesitas cinco. ¿Y la piedra? El nuevo panel del primer refugio te muestra cuánto llevas de cada recurso mientras recorres el bosque.",
+    "texto": [
+      "En la versión en desarrollo, cada material tiene su propia barra en la esquina superior izquierda. Al reunir suficiente fibra, su fila se vuelve verde y aparece una marca de verificación. Si ya tienes una cuerda, la guía la da por lista y puedes seguir buscando piedra.",
+      "Cuando reúnes todo, las barras dejan sitio a las instrucciones para fabricar la pala. Más adelante puedes fijar una receta y seguir un encargo del huerto a la vez. Cada uno tiene su propio espacio debajo de la misión principal."
+    ],
+    "firma": "c1bf10b7cf4047b13950"
+  },
   {
     "id": "un-refugio-entre-dos",
     "fecha": "2026-12-13",
@@ -665,7 +678,7 @@ const etapas = [
       ],
       [
         "El primer refugio",
-        "En partidas nuevas hay doce piedras cerca del avión. Sigue los ocho pasos de la guía con J y aprovecha los troncos y tocones antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
+        "Sigue los ocho pasos de la guía con J. El panel muestra cuánto llevas de cada material y marca en verde lo que ya reuniste. En partidas nuevas hay doce piedras junto al avión. Aprovecha los troncos y tocones antes de que lleguen osos y lobos al amanecer del segundo día. Si reapareces fuera en plena tormenta, tienes dos minutos de aire de reserva.",
         "valle",
         "primer-refugio"
       ]
