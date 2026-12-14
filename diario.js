@@ -1,8 +1,24 @@
-const revision = "38c1ccb3-e463-408d-a279-70c7c47db463";
+const revision = "81ed25b7-6a8a-44b8-8aab-11b8c7b8a735";
 
 const version = "0.1.1";
 
 const entradas = [
+  {
+    "id": "una-trucha-por-tres-semillas",
+    "fecha": "2026-12-14",
+    "tipo": "Exploración",
+    "foto": "cabana",
+    "titulo": "Una trucha por tres semillas en Los Adaptados",
+    "resumen": "En el muelle puedes conseguir la cena de hoy o empezar la cosecha de mañana. Si guardas la trucha, Mateo te la cambia por tres semillas de lechuga en la aldea al sur de la gasolinera.",
+    "texto": [
+      "En la versión en desarrollo, lleva una baya al muelle del pescador. Pulsa E junto a la caña y mira la boya. Cuando se hunda, vuelve a pulsar E. Si prefieres comer lo que pesques, asa la trucha en la fogata o añade una papa y prepara un caldo en la olla.",
+      "De camino al mercado, busca las maletas del vuelo 72. En total hay 30 maletas, mochilas y bolsos repartidos por el valle. Cambian de sitio al empezar una partida nueva y conservan lo que dejes dentro al guardar. Mantén E para revisarlos. Entre los hallazgos posibles hay un casco con linterna y un traje de tormenta usado.",
+      "El traje puede tener entre un 35 % y un 60 % de vida útil. Lleva dos selladores a Viktor para que lo deje como nuevo. En el puesto de Bruno, consulta la oferta del día antes de gastar la chatarra.",
+      "Habla con los vecinos con E. Los encargos y los trueques te ayudan a ganar reputación. Al alcanzar el rango de Amigo, algunos intercambios te cuestan un material menos. Uno de los siete encargos consiste en devolver la luz al mercado. Pulsa J y abre Vuelo 72 para consultar tus entregas, las maletas revisadas y los cinco logros.",
+      "También estamos probando dos cambios visuales para el regreso al refugio. Durante la tormenta, las ráfagas se hacen más visibles cuando arrecia el viento. Bajo tierra, la opción Paneles permite elegir madera envejecida para el dormitorio y acero galvanizado para el taller sin cambiar la distribución."
+    ],
+    "firma": "484f9dc91160705f313e"
+  },
   {
     "id": "primera-llave-inglesa",
     "fecha": "2026-12-14",
@@ -729,6 +745,24 @@ const etapas = [
         "Reconoce los frijoles, la pasta, la sopa y las lentejas por su etiqueta. Si tienes hambre y te falta vida, elige sopa o lentejas. Al terminar de comer con la cuchara, guarda la lata para reciclarla en la mesa de trabajo.",
         "valle",
         "conservas"
+      ],
+      [
+        "Trueque en Los Adaptados",
+        "Visita los seis puestos al sur de la gasolinera. Cumple siete encargos, repara el generador del mercado y sube de rango para conseguir descuentos. Bruno tiene una oferta especial al día. Consulta tu reputación y tus logros con J.",
+        "valle",
+        "los-adaptados"
+      ],
+      [
+        "El equipaje del vuelo 72",
+        "Busca 30 maletas, mochilas y bolsos que cambian de lugar en cada partida nueva. Una vez vacíos, no se rellenan. Puedes encontrar un casco con linterna y un traje usado que Viktor repara a cambio de dos selladores.",
+        "valle",
+        "equipaje-vuelo-72"
+      ],
+      [
+        "Pescar en el muelle",
+        "Usa una baya como cebo y recoge el sedal cuando baje la boya. Elige entre asar la trucha, cocinar un caldo con papa o cambiar la captura por semillas para el huerto.",
+        "valle",
+        "pesca-muelle"
       ]
     ]
   ],
@@ -762,9 +796,21 @@ const etapas = [
       ],
       [
         "Un mundo compartido",
-        "Los dos jugadores ven las galerías, las puertas, los cables y el contenido de las cajas. También comparten la tormenta y pueden colaborar en la reparación de HELIOS‑7. La mochila y la salud son individuales.",
+        "Los dos jugadores comparten galerías, puertas, cables, cajas y tormentas, y pueden colaborar en HELIOS‑7. La mochila y la salud son individuales. Falta comprobar entre dos equipos qué pasa si ambos abren la misma maleta del vuelo 72 a la vez o si uno se reconecta después de restaurar la luz del mercado.",
         "coop",
         "mundo-compartido"
+      ],
+      [
+        "Paneles para cada habitación",
+        "Prueba distintos acabados en el búnker. Puedes elegir madera envejecida, acero galvanizado o dejar la pared a la vista. Cada sala conserva su propio estilo.",
+        "base",
+        "paneles-habitaciones"
+      ],
+      [
+        "Ráfagas durante la tormenta",
+        "En la superficie estamos probando cambios en la cantidad y el movimiento de las partículas para que se distinga cuándo arrecia el viento durante el temporal.",
+        "valle",
+        "rafagas-temporal"
       ]
     ]
   ],
