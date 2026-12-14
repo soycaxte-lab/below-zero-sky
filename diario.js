@@ -1,8 +1,23 @@
-const revision = "296ac23a-fc6b-4cce-954a-ba25c5353ca0";
+const revision = "3c57c8f3-cb4a-4137-b6b5-13b3730b28cc";
 
 const version = "0.1.2";
 
 const entradas = [
+  {
+    "id": "ocho-lechugas-por-gas",
+    "fecha": "2026-12-14",
+    "tipo": "Supervivencia",
+    "foto": "cultivo",
+    "titulo": "Ocho lechugas por un cilindro de gas",
+    "resumen": "¿Te sobra parte de la cosecha? En la versión en desarrollo, Ramiro te cambia ocho lechugas o doce papas por un cilindro pequeño. Con esa carga puedes cocinar seis truchas.",
+    "texto": [
+      "Busca la torre detrás del mercado de Los Adaptados. El camino entre el comedor y la enfermería lleva al mostrador de Ramiro. Puedes consultar los precios desde el diario con J y cerrar el trato en persona.",
+      "En el búnker, equipa el cilindro y pulsa E frente a la cocina. Luego toma una trucha cruda y vuelve a pulsar E. Guarda el envase vacío. Cuando alcances el rango Visitante, rellenarlo te costará menos que comprar otro.",
+      "Si prefieres gastar el gas en el huerto, el climatizador acelera el crecimiento de los cultivos cercanos un 35 %. Todavía tendrás que regarlos y darles la luz que necesiten.",
+      "Cuando el mercado recupere la electricidad, Ramiro tendrá un encargo para ti. Antes de aceptar «El último pozo», revisa tus reservas. Ramiro deja de vender gas mientras dura la misión. En una prueba local con un invitado simulado, comprobamos que el corte y el avance de la misión se comparten en ambos sentidos."
+    ],
+    "firma": "1b9c51d58a09d93b7033"
+  },
   {
     "id": "una-maleta-entre-dos",
     "fecha": "2026-12-14",
@@ -762,7 +777,7 @@ const etapas = [
       ],
       [
         "Trueque en Los Adaptados",
-        "Visita los seis puestos al sur de la gasolinera. Cumple siete encargos, repara el generador del mercado y sube de rango para conseguir descuentos. Bruno tiene una oferta especial al día. Consulta tu reputación y tus logros con J.",
+        "Al sur de la gasolinera, revisa la oferta diaria de Bruno y visita el puesto de Ramiro. Cambia cosechas por gas y gana reputación para acceder a recargas y cilindros más grandes. Tras devolver la corriente al mercado, puedes aceptar «El último pozo». Consulta los precios y el objetivo con J.",
         "valle",
         "los-adaptados"
       ],
@@ -777,6 +792,12 @@ const etapas = [
         "Usa una baya como cebo y recoge el sedal cuando baje la boya. Elige entre asar la trucha, cocinar un caldo con papa o cambiar la captura por semillas para el huerto.",
         "valle",
         "pesca-muelle"
+      ],
+      [
+        "Gas natural para el búnker",
+        "Usa el gas para cocinar, calentar agua, recuperar energía junto al calefactor o acelerar el huerto y el horno. El rango Aliado desbloquea el generador de gas. Con el pozo en servicio y el rango Protector, puedes instalar una toma y pagar tres entregas con 12 lechugas y 18 papas.",
+        "base",
+        "gas-del-bunker"
       ]
     ]
   ],
@@ -810,7 +831,7 @@ const etapas = [
       ],
       [
         "Un mundo compartido",
-        "Los dos comparten galerías, puertas, cables, cajas, tormentas y la red de HELIOS‑7. En una prueba local coincidieron el contenido de las maletas, el desgaste del traje y la luz del mercado. Cada jugador conserva su mochila, su salud y sus propios trueques. Queda probar en dos PC la apertura simultánea y la reconexión en la aldea.",
+        "Los dos comparten galerías, puertas, cables, cajas, tormentas y la red de HELIOS‑7. En pruebas locales coincidieron el botín, el desgaste del traje, la luz del mercado y el progreso de «El último pozo». Cada jugador conserva su mochila, su salud y sus trueques. Queda probar la apertura simultánea de maletas y la reconexión en dos PC.",
         "coop",
         "mundo-compartido"
       ],
