@@ -1,8 +1,24 @@
-const revision = "7e211d6e-35db-4a9d-bd4e-f1ac5b1e8a7d";
+const revision = "dc0b777f-cd73-43c3-bc56-d823c6225ebe";
 
 const version = "0.1.2";
 
 const entradas = [
+  {
+    "id": "huellas-en-el-bosque",
+    "fecha": "2026-12-17",
+    "tipo": "Compañeros",
+    "foto": "puesto",
+    "titulo": "Huellas en el bosque · Un perro lobo en P24",
+    "resumen": "¿A quién llevarías contigo al salir del refugio? Una idea de la comunidad llegó al campamento. En El Valle V2 ya estamos probando cómo ganarnos la confianza de un perro lobo.",
+    "texto": [
+      "Al acercarte al campamento P24, mira alrededor de la fogata. Cuando descubras al perro, abre el mapa con M y busca la huella. Puedes ir a por suministros y volver después.",
+      "Acércate con una venda equipada y pulsa E. Luego ofrécele una botella de agua potable y, por último, una conserva, carne cocida o trucha asada. El agua sucia no sirve. Si le das una conserva, te quedas con la lata vacía.",
+      "Cuando confíe en ti, caminará a tu lado y echará a correr si te adelantas. Míralo y pulsa E para que se siente y te espere. La huella vuelve a aparecer en el mapa. Regresa junto a él y pulsa E otra vez para que te siga.",
+      "En una prueba individual le pedimos que esperara, guardamos y volvimos a entrar. Allí seguía. Queremos comprobar cómo se desenvuelve en viajes más largos, en las orillas y en los pasillos estrechos del búnker.",
+      "Gracias a quienes propusieron esta compañía y la idea de entrenar juntos. ¿Qué le enseñarías primero, a rastrear una prenda de un pasajero o a caminar en silencio cuando hay lobos cerca?"
+    ],
+    "firma": "5dade496e6b155db0ad9"
+  },
   {
     "id": "una-ventana-para-volver",
     "fecha": "2026-12-17",
@@ -880,6 +896,18 @@ const etapas = [
         "El mapa y una señal de luz te ayudan a recuperar tus cosas. Estamos probando la salida del río, las escaleras, los lugares de reaparición y el regreso a una zona despejada tras guardar y volver a entrar.",
         "valle",
         "regreso-al-valle"
+      ],
+      [
+        "El perro lobo de P24",
+        "Cúralo, dale agua potable y comida. Puede seguirte o esperar sentado. Una huella en el mapa permite encontrarlo. La prueba individual conservó el vínculo y el lugar de espera al cargar la partida.",
+        "valle",
+        "perro-lobo"
+      ],
+      [
+        "Viajar con el perro lobo",
+        "El perro adapta el paso a la distancia. Queda probar a fondo la recuperación si se queda atrás, el aviso ante depredadores, las orillas y la entrada al búnker.",
+        "valle",
+        "perro-rutas"
       ]
     ]
   ],
@@ -892,6 +920,24 @@ const etapas = [
         "Queremos abrir más caminos y dar motivos para explorar los edificios abandonados.",
         "valle",
         "rutas"
+      ],
+      [
+        "Un compañero con nombre propio",
+        "Queremos poder elegir su nombre, verlo crecer, acariciarlo y preparar un rincón del búnker con cama, comedero, agua y juguetes.",
+        "base",
+        "perro-vinculo"
+      ],
+      [
+        "Olfato, sigilo y confianza",
+        "Queremos entrenar el olfato siguiendo rastros de supervivientes, practicar el sigilo y explorar órdenes para buscar, alertar, proteger y volver al refugio. También estudiamos cómo dar esas órdenes con un menú radial.",
+        "valle",
+        "perro-entrenamiento"
+      ],
+      [
+        "Cuidarlo durante la tormenta",
+        "Estamos valorando un arnés con alforjas, una máscara con filtros y un botiquín. Queremos que puedas decidir cuándo salir juntos y cómo rescatarlo si resulta herido. Las consecuencias según la dificultad siguen abiertas.",
+        "valle",
+        "perro-tormentas"
       ]
     ]
   ]
