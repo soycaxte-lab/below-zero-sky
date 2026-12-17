@@ -1,8 +1,26 @@
-const revision = "f2d23933-7b90-4840-8a1a-a106f8648ddd";
+const revision = "01e388bc-0deb-4315-bdd9-a2575de6e0a6";
 
 const version = "0.1.2";
 
 const entradas = [
+  {
+    "id": "pantano-del-junco",
+    "fecha": "2026-12-17",
+    "tipo": "Diario de desarrollo",
+    "foto": "junco",
+    "titulo": "KOVA y el Pantano del Junco",
+    "resumen": "El valle ya tiene nombre. Y al sur del puente estamos probando una selva donde la luz te indica cómo volver.",
+    "texto": [
+      "KOVA es el nombre definitivo de nuestra aventura. En las letras hay madera, piedra y musgo. La luz turquesa del ojo de buey apunta a lo que más nos gusta de este mundo. Hasta bajo tierra, una pequeña luz puede hacerte sentir en casa.",
+      "Seguimos el río hacia el sur y probamos a abrir su cauce entre las raíces. Desde la pasarela, un árbol rosado señala dónde está la última mesa de madera. Encima hay una radio.",
+      "Al sintonizar la frecuencia 91.7 se encienden nueve balizas azules, una tras otra, hasta la entrada. Nos gustaría que esa radio también recogiera una voz del vuelo 72.",
+      "Las capturas son del prototipo en Unity. Aún estamos probando la zona por separado. Queda revisar el rendimiento, las orillas y cómo se mueve el perro lobo entre los islotes."
+    ],
+    "fotos": [
+      "orilla",
+      "balizas"
+    ]
+  },
   {
     "id": "huellas-en-el-bosque",
     "fecha": "2026-12-17",
@@ -617,6 +635,11 @@ const medios = [
     "Compañero"
   ],
   [
+    "junco",
+    "Pantano del Junco · Prototipo",
+    "Valle"
+  ],
+  [
     "bahia",
     "La orilla de la aldea",
     "Valle"
@@ -770,6 +793,16 @@ const medios = [
     "piedra",
     "Piedra en mano",
     "Equipo"
+  ],
+  [
+    "orilla",
+    "Las raíces del Junco · Prototipo",
+    "Valle"
+  ],
+  [
+    "balizas",
+    "El regreso al puente · Prototipo",
+    "Valle"
   ]
 ];
 
@@ -891,6 +924,12 @@ const etapas = [
         "La nota del campamento abre una ruta hacia la ciudad. Recupera el receptor, vuelve a la mesa del refugio y escucha el canal de P24. Lleva el walkie cuando salgas a explorar.",
         "helios",
         "radio-p24"
+      ],
+      [
+        "El búnker por dentro",
+        "Los muebles, adornos, filtros y depósitos tienen iconos y vistas de construcción que muestran el modelo que vas a colocar.",
+        "base",
+        "hogar-kova"
       ]
     ]
   ],
@@ -898,6 +937,12 @@ const etapas = [
     "En pruebas",
     "CircleDot",
     [
+      [
+        "Pantano del Junco",
+        "En una copia del valle probamos el cruce entre islotes y una radio que ilumina el regreso. Queda medir el rendimiento y revisar el paso del perro lobo.",
+        "valle",
+        "pantano-del-junco"
+      ],
       [
         "Bases de varios pisos",
         "Medimos cuánto aguantan las baterías y los filtros, y comprobamos que las conexiones se conserven al cargar la partida.",

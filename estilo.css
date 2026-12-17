@@ -241,3 +241,20 @@ audio{width:100%;margin-bottom:18px}
 [data-trailer] svg{fill:currentColor;width:18px}
 @media(max-width:620px){.cinema .modalbar{padding-left:15px}.film-actions{padding-inline:15px}.film-actions .share{width:auto;padding:8px 12px;font-size:12px}.film-actions .share span{display:inline}.film-actions .more{font-size:12px}}
 @media(max-height:500px){.cinema{width:min(96vw,157dvh)}.cinema video{max-height:90dvh}.cinema .modalbar,.film-actions{display:none}}
+
+/* KOVA · madera, latón y luz de agua */
+:root{--paper:#f8f4e9;--pine:#175b50;--ink:#183d35;--accent:#dca355;--leaf:#e4ebd8;--card:#fffdf6}
+.brand{letter-spacing:.035em;font-weight:850;gap:8px;color:#573623}
+.brand img{height:42px;width:42px}
+.hero{background:linear-gradient(#e2efea,#faf1d7 70%)}
+.hero:not(.alt) h1{width:100%;max-width:485px;aspect-ratio:2.51;overflow:clip;position:relative;margin:9px 0 18px -2.6%;mix-blend-mode:multiply}
+.hero:not(.alt) h1 img{position:absolute;width:135%;max-width:none;height:auto;top:-45%;left:-17.5%;mask-image:radial-gradient(ellipse 53% 43%,black 65%,transparent 100%);pointer-events:none}
+.hero.alt h1{font-size:clamp(55px,5.3vw,80px);max-width:100%}
+.eyebrow span{background:#32988d;box-shadow:0 0 0 4px #409b8929,0 0 14px #61dacf}
+.album:after{background:repeating-linear-gradient(110deg,#e5b067de 0 9px,#eec185de 9px 18px)}
+@media(max-width:800px){
+ .hero:not(.alt) h1{width:min(90%,350px);margin:8px auto 12px}
+ .hero.alt h1{font-size:clamp(42px,10vw,65px)}
+ .brand img{height:36px;width:36px}
+ .eyebrow{font-size:11px;letter-spacing:.12em}
+}

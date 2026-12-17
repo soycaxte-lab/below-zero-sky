@@ -24,10 +24,12 @@ function scrollNav(){
 }
 window.addEventListener('scroll',scrollNav,{passive:true});
 const slides=[
- ['paseo','En desarrollo','Below Zero Sky',$('.lead').textContent,$('.actions').innerHTML,'Campamento P24'],
+ ['paseo','Supervivencia en desarrollo','KOVA',$('.lead').textContent,$('.actions').innerHTML,'Campamento P24'],
+ ['junco','Prototipo de bioma','El pantano','Entre las raíces hay una antena. Sintoniza la radio y sigue las luces azules para encontrar el camino de vuelta.', '<a class="btn primary" href="#entrada/pantano-del-junco">Conocer el pantano '+icon('ArrowRight')+'</a>','Pantano del Junco'],
  ['bahia','Exploración','La laguna','Sigue la orilla hasta el muelle de los Adaptados. Fuera de la muralla, los puestos del mercado ya están abiertos.', '<a class="btn primary" href="#entrada/ocho-lechugas-por-gas">Visitar el mercado '+icon('ArrowRight')+'</a>','Aldea de los Adaptados'],
  ['hogar','Construcción','Bajo tierra','Fuera sopla la tormenta. Dentro, las lámparas del huerto siguen encendidas. ¿Cuánto tiempo aguantarán los filtros?', '<a class="btn primary" href="#entrada/refugio">Descubrir el búnker '+icon('ArrowRight')+'</a>','Interior del búnker']
 ];
+const logo=$('h1 img');
 let current=0;
 function slide(delta){
  current=(current+delta+slides.length)%slides.length;
@@ -38,7 +40,7 @@ function slide(delta){
  }
  $$('.landscape img').forEach((el,i)=>{el.classList.toggle('show',i===current);el.setAttribute('aria-hidden',i!==current)});
  $('.hero').classList.toggle('alt',current!==0);
- $('#kicker').textContent=label;$('h1').textContent=title;$('.lead').textContent=desc;
+ $('#kicker').textContent=label;$('h1').replaceChildren(current===0?logo:title);$('.lead').textContent=desc;
  $('.actions').innerHTML=buttons;$('#num').textContent=String(current+1).padStart(2,'0');
  $('#lugar').textContent=lugar;
 }
@@ -196,8 +198,8 @@ document.addEventListener('keydown',e=>{
 });
 function trailer(play){
  modal('cinema',`<section>
-   <div class="modalbar"><h3 id="modalTitle">Below Zero Sky</h3><b>Tráiler · 0:50</b></div>
-   <video controls playsinline preload="metadata" aria-label="Tráiler de El Valle V2" aria-describedby="film-desc" poster="assets/paseo.webp" src="assets/valle-trailer.mp4">
+   <div class="modalbar"><h3 id="modalTitle">KOVA</h3><b>Tráiler · 0:50</b></div>
+   <video controls playsinline preload="metadata" aria-label="Tráiler de KOVA · El Valle" aria-describedby="film-desc" poster="assets/paseo.webp" src="assets/valle-trailer.mp4">
     <track kind="captions" src="assets/valle-es.vtt" srclang="es" label="Español">
    </video>
    <p id="film-desc" class="sr">Un explorador y un perro lobo recorren el bosque y visitan el mercado de la aldea. Una tormenta tóxica cubre el valle. Bajo tierra los esperan un huerto y el calor de la chimenea.</p>
@@ -245,7 +247,7 @@ function share(){
  const topic=section==='#ruta'?['roadmap','Descubre qué funciona ya en el valle, qué estamos probando y qué planeamos para el búnker, HELIOS‑7 y el cooperativo.']:
   section==='#historia'?['historia','El vuelo 72 se parte sobre el valle. Entre los restos del avión y la próxima tormenta, una señal de radio te pone sobre la pista de HELIOS‑7. Descubre la historia.']:null;
  const url=p||!topic?location.href:location.href.split('#')[0]+section;
- const msg=p?'BELOW ZERO SKY — '+p.titulo+'\n\n'+p.resumen:topic?'BELOW ZERO SKY — '+(section==='#ruta'?'Roadmap':'La historia')+'\n\n'+topic[1]:'BELOW ZERO SKY\n\nEntre los pinos del campamento P24 hay un perro lobo. ¿Qué le enseñarías primero? Descubre el valle, el mercado y la vida bajo tierra antes de que llegue la tormenta.\n\n#BelowZeroSky #DesarrolloIndie';
+ const msg=p?'KOVA — '+p.titulo+'\n\n'+p.resumen:topic?'KOVA — '+(section==='#ruta'?'Roadmap':'La historia')+'\n\n'+topic[1]:'KOVA\n\nEntre los pinos del campamento P24 hay un perro lobo. ¿Qué le enseñarías primero? Descubre el valle, el mercado y la vida bajo tierra antes de que llegue la tormenta.\n\n#KOVA #DesarrolloIndie';
  modal('share-dialog',`<section class="sharebox"><h3 id="modalTitle">Compartir ${p?'entrada':topic?.[0]||'proyecto'}</h3><p>${pub?'Copia el texto y el enlace para compartirlos.':'Copia el texto para tus redes. Esta vista local no tiene un enlace público.'}</p><textarea id="message" aria-label="Texto para compartir" rows="6">${esc(msg+(pub?'\n\n'+url:''))}</textarea><button class="btn primary" data-action="copiar">${icon('Copy')}Copiar texto</button></section>`);
 }
 document.addEventListener('click',async e=>{
