@@ -4,59 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BELOW ZERO SKY — Diario de desarrollo</title>
-<meta name="description" content="Sigue el desarrollo de BELOW ZERO SKY, un juego de supervivencia en primera persona. Descubre el valle, el búnker, las tormentas de HELIOS y los planes del proyecto.">
-<meta name="theme-color" content="#0e1011">
+<meta name="description" content="Sigue el desarrollo de BELOW ZERO SKY, una aventura de supervivencia en primera y tercera persona. Descubre el valle, el búnker, las tormentas de HELIOS y los planes del proyecto.">
+<meta name="theme-color" content="#fff9ea">
 <meta property="og:title" content="BELOW ZERO SKY · Diario de desarrollo">
-<meta property="og:description" content="Un avión cae en el valle. La próxima tormenta se acerca. ¿Qué construirías bajo tierra?">
+<meta property="og:description" content="Un perro lobo te espera en el campamento. Explora el valle y construye un hogar bajo tierra antes de la próxima tormenta.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://soycaxte-lab.github.io/below-zero-sky/">
 <meta property="og:url" content="https://soycaxte-lab.github.io/below-zero-sky/">
 <meta property="og:site_name" content="BELOW ZERO SKY">
-<meta property="og:image" content="https://soycaxte-lab.github.io/below-zero-sky/assets/below-zero-sky.jpg">
+<meta property="og:image" content="https://soycaxte-lab.github.io/below-zero-sky/assets/encuentro-p24.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="BELOW ZERO SKY. Una superviviente contempla el valle de HELIOS al atardecer.">
+<meta property="og:image:alt" content="BELOW ZERO SKY. El explorador y el perro lobo junto a la tienda del campamento P24.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="marca.svg">
-<link rel="stylesheet" href="estilo.css?v=1213coop">
+<link rel="icon" type="image/svg+xml" href="marca.svg?v=valle">
+<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=valle17">
 <script src="iconos.js" defer></script>
-<script src="diario.js?v=012coop" defer></script>
-<script src="valle.js?v=1213coop" defer></script>
+<script src="diario.js?v=valle17" defer></script>
+<script src="valle.js?v=valle17" defer></script>
 </head>
 <body>
 <a class="skip" href="#diario">Ir al diario</a>
 <header>
  <div class="wrap top">
-  <a class="brand" href="#inicio"><img src="marca.svg" width="56" height="40" alt="">Below Zero Sky</a>
+  <a class="brand" href="#inicio"><img src="marca.svg?v=valle" width="56" height="40" alt="">Below Zero Sky</a>
   <nav aria-label="Secciones" id="links">
    <a href="#inicio" aria-current="location">Inicio</a><a href="#diario">Diario</a><a href="#ruta">Roadmap</a><a href="#historia">Historia</a><a href="#galeria">Galería</a><a href="#juego">El juego</a>
   </nav>
   <div class="tools">
    <button class="icon audio" title="Activar sonido ambiente" aria-label="Sonido ambiente" aria-pressed="false" data-icon="VolumeX"></button>
-   <button class="share" data-action="compartir"><i data-icon="Share2"></i><span>Compartir</span></button>
+   <button aria-label="Compartir" class="share" data-action="compartir"><i data-icon="Share2"></i><span>Compartir</span></button>
    <button class="icon burger" data-icon="Menu" aria-label="Menú" aria-controls="links" aria-expanded="false"></button>
   </div>
  </div>
 </header>
 <main>
  <section id="inicio" class="hero" aria-label="Presentación" aria-roledescription="carrusel">
-  <div class="landscape"><img src="assets/portada.webp" class="show" alt="Arte conceptual del valle de HELIOS al atardecer" fetchpriority="high"></div>
   <div class="wrap stage">
    <div class="copy" aria-live="polite">
     <div class="eyebrow"><span></span><b id="kicker">En desarrollo</b></div>
     <h1>Below Zero Sky</h1>
-    <p class="lead">Sobrevive al accidente, explora el valle y construye tu búnker antes de que llegue la próxima tormenta tóxica.</p>
+    <p class="lead">Explora el valle, gánate la confianza de un perro lobo y construye un hogar bajo tierra antes de la próxima tormenta.</p>
     <div class="actions">
-     <button class="btn primary" data-action="cine"><i data-icon="Play"></i>Ver cinemática</button>
-     <a class="btn outline" href="#historia">Conocer la historia<i data-icon="ArrowDown"></i></a>
+     <a class="btn primary" href="#galeria"><i data-icon="Compass"></i>Explorar el valle</a>
+     <a class="more" href="#historia">La historia<i data-icon="ArrowDown"></i></a>
     </div>
    </div>
-   <div class="slider">
-    <span id="num">01</span><div class="progress"><div></div></div><span class="total">03</span>
-    <button class="icon square" data-slide="-1" aria-label="Anterior" data-icon="ChevronLeft"></button>
-    <button class="icon square" data-slide="1" aria-label="Siguiente" data-icon="ChevronRight"></button>
+   <figure class="album">
+    <div class="landscape"><img src="assets/paseo.webp" class="show" alt="El explorador conoce al perro lobo junto a la tienda de campaña" fetchpriority="high"></div>
+    <figcaption class="slider">
+     <i data-icon="MapPin"></i><strong id="lugar">Campamento P24</strong>
+     <button class="icon square" data-slide="-1" aria-label="Anterior" data-icon="ChevronLeft"></button>
+     <span id="num">01</span><span class="total">/ 03</span>
+     <button class="icon square" data-slide="1" aria-label="Siguiente" data-icon="ChevronRight"></button>
+    </figcaption>
+   </figure>
+  </div>
+ </section>
+ <section id="diario" class="block wrap">
+  <div class="row"><h2><i data-icon="BookOpen"></i>Diario de desarrollo</h2><button id="more" class="more" aria-expanded="false" aria-controls="posts">Ver todas las entradas<i data-icon="ArrowRight"></i></button></div>
+  <div id="posts" class="grid"></div>
+ </section>
+ <section id="ruta" class="block">
+  <div class="wrap">
+   <div class="row"><h2><i data-icon="Map"></i>Roadmap <time datetime="2026-12">Dic 2026</time></h2><span id="version"></span></div>
+   <div class="road-info">
+    <p>Así avanza la versión interna de <strong>Below Zero Sky</strong>. Abre cada objetivo para ver los detalles.</p>
+    <div id="legend" aria-label="Estado de los objetivos" role="group"></div>
    </div>
+   <div id="plan" class="grid"></div>
   </div>
  </section>
  <aside id="coop" aria-labelledby="coop-title">
@@ -79,22 +97,8 @@
    </div>
   </div>
  </aside>
- <section id="diario" class="block wrap">
-  <div class="row"><h2>Diario de desarrollo</h2><button id="more" class="more" aria-expanded="false" aria-controls="posts">Ver todas las entradas<i data-icon="ArrowRight"></i></button></div>
-  <div id="posts" class="grid"></div>
- </section>
- <section id="ruta" class="block">
-  <div class="wrap">
-   <div class="row"><h2>Roadmap <time datetime="2026-12">Dic 2026</time></h2><span id="version"></span></div>
-   <div class="road-info">
-    <p>Así avanza la versión interna de <strong>Below Zero Sky</strong>. Abre cada objetivo para ver los detalles.</p>
-    <div id="legend" aria-label="Estado de los objetivos" role="group"></div>
-   </div>
-   <div id="plan" class="grid"></div>
-  </div>
- </section>
  <section id="historia" class="wrap block" aria-labelledby="storyTitle">
-  <div class="row"><h2 id="storyTitle">La historia</h2><button class="more" data-action="cine"><i data-icon="Play"></i>Ver prólogo</button></div>
+  <div class="row"><h2 id="storyTitle"><i data-icon="Compass"></i>La historia</h2><a class="more" href="#entrada/vuelo-72">El accidente<i data-icon="ArrowUpRight"></i></a></div>
   <div class="chapters" role="group" aria-label="Capítulos de la historia">
    <button aria-pressed="true" aria-controls="vuelo"><span>01</span> Vuelo 72</button>
    <button aria-pressed="false" aria-controls="ventanas"><span>02</span> Las ventanas</button>
@@ -102,7 +106,7 @@
   </div>
   <div class="scenes" aria-live="polite">
    <article class="scene" id="vuelo">
-    <img loading="lazy" src="assets/accidente.webp" alt="La cola del vuelo 72 entre pinos y maletas dispersas">
+    <img loading="lazy" src="assets/avion.webp" alt="El explorador frente a los restos del vuelo 72">
     <div>
      <span class="meta"><i data-icon="MapPin"></i> Sector B6 · 2049</span>
      <h3>El último vuelo</h3>
@@ -112,7 +116,7 @@
     </div>
    </article>
    <article class="scene" id="ventanas" hidden>
-    <img loading="lazy" src="assets/bosque.webp" alt="Rayos de sol entre los árboles del valle">
+    <img loading="lazy" src="assets/tormenta.webp" alt="Niebla tóxica sobre el claro del avión">
     <div>
      <span class="meta"><i data-icon="CloudLightning"></i> El valle · Superficie</span>
      <h3>El aire tiene un límite</h3>
@@ -122,7 +126,7 @@
     </div>
    </article>
    <article class="scene" id="senal" hidden>
-    <img loading="lazy" src="assets/estacion.webp" alt="Entrada cerrada de HELIOS-7 con la luz de emergencia encendida">
+    <img loading="lazy" src="assets/aerogeneradores.webp" alt="Los molinos de HELIOS entre los pinos">
     <div>
      <span class="meta"><i data-icon="Radio"></i> Red de emergencia</span>
      <h3>Una voz bajo tierra</h3>
@@ -134,23 +138,23 @@
   </div>
  </section>
  <section id="galeria" class="wrap block">
-  <div class="row"><h2>Galería</h2><div id="filters" role="group" aria-label="Filtrar galería"></div></div>
+  <div class="row"><h2><i data-icon="Image"></i>Galería</h2><div id="filters" role="group" aria-label="Filtrar galería"></div></div>
   <div id="gallery" class="grid"></div>
   <div class="end"><button class="btn outline" id="expand" aria-controls="gallery" aria-expanded="false"></button></div>
  </section>
  <section id="juego" class="block">
   <div class="wrap about">
    <div><h2>El juego</h2>
-    <p>Below Zero Sky es un juego de supervivencia en primera persona para PC. Sales al valle con espacio limitado en la mochila. ¿Vuelves con semillas para el huerto o con las piezas que le faltan al generador?</p>
+    <p>Below Zero Sky es una aventura de supervivencia para PC. Puedes alternar entre primera y tercera persona. Sales al valle con espacio limitado en la mochila. ¿Vuelves con semillas para el huerto o con las piezas que le faltan al generador?</p>
     <p>Bajo tierra, cada decisión cuenta. Un segundo piso te da espacio para cultivar, pero las lámparas gastan energía y los generadores llenan el refugio de humo. Cuando cierres la escotilla, tendrás que mantener el aire limpio hasta que pase la tormenta.</p>
-    <button class="btn primary" data-action="cine"><i data-icon="Play"></i>Ver cinemática</button>
+    <a class="btn primary" href="#entrada/huellas-en-el-bosque">Conoce al perro lobo<i data-icon="ArrowRight"></i></a>
    </div>
    <div id="guide"></div>
   </div>
  </section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#inicio"><img src="marca.svg" width="46" height="35" alt="">Below Zero Sky</a><span>Proyecto independiente en desarrollo · 2026</span><a href="#inicio">Volver arriba<i data-icon="ArrowUp"></i></a></div></footer>
+<footer><div class="wrap"><a class="brand" href="#inicio"><img src="marca.svg?v=valle" width="46" height="35" alt="">Below Zero Sky</a><span>Proyecto independiente en desarrollo · 2026</span><a href="#inicio">Volver arriba<i data-icon="ArrowUp"></i></a></div></footer>
 <dialog aria-labelledby="modalTitle"><button class="icon close" aria-label="Cerrar" data-close data-icon="X"></button><div id="inside"></div></dialog>
 <div id="notice" role="status"></div>
-<noscript>Activa JavaScript para ver las entradas, la galería y la cinemática.</noscript>
+<noscript>Activa JavaScript para ver las entradas, la galería y el roadmap.</noscript>
 </body></html>

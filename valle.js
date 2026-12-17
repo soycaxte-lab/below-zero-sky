@@ -3,7 +3,7 @@ const $ = s=>document.querySelector(s);
 const $$ = s=>Array.from(document.querySelectorAll(s));
 const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const icon = name=>`<svg viewBox="0 0 24 24" aria-hidden="true">${iconos[name]}</svg>`;
-const img = (name,alt='',lazy=true)=>`<img src="assets/${name}.webp" alt="${esc(alt)}" ${lazy?'loading="lazy"':''}>`;
+const img = (name,alt='',lazy=true)=>`<img src="assets/${name}.webp?v=valle17" alt="${esc(alt)}" ${lazy?'loading="lazy"':''}>`;
 const fecha = s=>new Date(s+'T12:00:00').toLocaleDateString('es-ES',{day:'2-digit',month:'short',year:'numeric'}).replaceAll(' de ',' ');
 const dialog=$('dialog'), inside=$('#inside');
 $$('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
@@ -24,30 +24,30 @@ function scrollNav(){
 }
 window.addEventListener('scroll',scrollNav,{passive:true});
 const slides=[
- ['portada','En desarrollo','Below Zero Sky',$('.lead').textContent,$('.actions').innerHTML],
- ['cabana','El valle','Entre tormentas','La cabaña del pescador, el puente y el campamento guardan pistas de lo que ocurrió antes de que el cielo cambiara.',`<a class="btn primary" href="#galeria">Ver galería ${icon('ArrowDown')}</a>`],
- ['refugio','Construcción','Bajo tierra','Dos pisos, cuatro generadores y un huerto. Descubre cómo pusimos a prueba la autonomía del refugio.',`<a class="btn primary" href="#entrada/refugio">Leer el diario ${icon('ArrowRight')}</a>`]
+ ['paseo','En desarrollo','Below Zero Sky',$('.lead').textContent,$('.actions').innerHTML,'Campamento P24'],
+ ['bahia','Exploración','La laguna','Sigue la orilla hasta el muelle de los Adaptados. Fuera de la muralla, los puestos del mercado ya están abiertos.', '<a class="btn primary" href="#entrada/ocho-lechugas-por-gas">Visitar el mercado '+icon('ArrowRight')+'</a>','Aldea de los Adaptados'],
+ ['hogar','Construcción','Bajo tierra','Fuera sopla la tormenta. Dentro, las lámparas del huerto siguen encendidas. ¿Cuánto tiempo aguantarán los filtros?', '<a class="btn primary" href="#entrada/refugio">Descubrir el búnker '+icon('ArrowRight')+'</a>','Interior del búnker']
 ];
 let current=0;
 function slide(delta){
  current=(current+delta+slides.length)%slides.length;
- let [file,label,title,desc,buttons]=slides[current];
+ let [,label,title,desc,buttons,lugar]=slides[current];
  let photo=$('.landscape img:nth-child('+(current+1)+')');
  if(!photo){
-   for(let i=$$('.landscape img').length;i<=current;i++)$('.landscape').insertAdjacentHTML('beforeend',img(slides[i][0],slides[i][2],false));
+   for(let i=$$('.landscape img').length;i<=current;i++)$('.landscape').insertAdjacentHTML('beforeend',img(slides[i][0],slides[i][5],false));
  }
  $$('.landscape img').forEach((el,i)=>{el.classList.toggle('show',i===current);el.setAttribute('aria-hidden',i!==current)});
  $('.hero').classList.toggle('alt',current!==0);
  $('#kicker').textContent=label;$('h1').textContent=title;$('.lead').textContent=desc;
  $('.actions').innerHTML=buttons;$('#num').textContent=String(current+1).padStart(2,'0');
- $('.progress div').style.width=100*(current+1)/slides.length+'%';
+ $('#lugar').textContent=lugar;
 }
 $$('[data-slide]').forEach(b=>b.onclick=()=>slide(Number(b.dataset.slide)));
 function swipe(el,change){
  let start;
  el.addEventListener('touchstart',e=>{start=e.touches[0]},{passive:true});
  el.addEventListener('touchend',e=>{
-  if(!start||e.target.closest('video,audio'))return;
+  if(!start||e.target.closest('audio'))return;
   let x=start.clientX-e.changedTouches[0].clientX,y=start.clientY-e.changedTouches[0].clientY;
   if(Math.abs(x)>55&&Math.abs(y)<Math.abs(x)*.55)change(Math.sign(x));
   start=null;
@@ -55,7 +55,7 @@ function swipe(el,change){
 }
 swipe($('.stage'),slide);
 
-// El ambiente se sintetiza localmente, sólo al pedirlo. Se suspende durante el vídeo.
+// El ambiente se sintetiza localmente, sólo al pedirlo. Se suspende al abrir una ventana.
 let ctx,master,sound=false;
 function ambience(){
  ctx=new AudioContext();master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
@@ -122,10 +122,10 @@ if(fechaAvance){
  sello.textContent=new Date(fechaAvance+'T12:00:00').toLocaleDateString('es-ES',{month:'short',year:'numeric'}).replace(' de ',' ');
 }
 const temas = [
- ['valle','El valle','Compass','cabana','Explora el pueblo y la ribera.','Calcula el tiempo que te queda para volver antes de la tormenta.'],
- ['base','El búnker','Pickaxe','huerto','Construye bajo tierra.','Mantén el aire limpio y el huerto en marcha con la energía que consigas.'],
- ['helios','HELIOS‑7','Zap','molinos','Tres torres, dos en marcha.','Devuelve la luz a la estación y sigue la pista de la red de emergencia.'],
- ['coop','Cooperativo','Radio','puesto','Sobrevivir en pareja.','Probamos cómo compartir el valle con otra persona en una red local.']
+ ['valle','El valle','Compass','bahia','Explora el pueblo y la ribera.','Calcula el tiempo que te queda para volver antes de la tormenta.'],
+ ['base','El búnker','Pickaxe','invernadero','Construye bajo tierra.','Mantén el aire limpio y el huerto en marcha con la energía que consigas.'],
+ ['helios','HELIOS‑7','Zap','aerogeneradores','Tres torres, dos en marcha.','Devuelve la luz a la estación y sigue la pista de la red de emergencia.'],
+ ['coop','Cooperativo','Radio','campamento','Sobrevivir en pareja.','Probamos cómo compartir el valle con otra persona en una red local.']
 ];
 const objetivos=etapas.flatMap(([estado,ic,items],i)=>items.map(([titulo,info,tema])=>({estado,ic,titulo,info,tema,i})));
 $('#legend').innerHTML=etapas.map(([nombre,ic],i)=>`<span class="phase-${i}">${icon(ic)}${esc(nombre)}</span>`).join('');
@@ -163,7 +163,7 @@ $('#filters').innerHTML=tags.map((s,i)=>`<button data-filter="${i}">${s}</button
 function gallery(){
  items=medios.filter(m=>!filter||m[2]===tags[filter]);
  $$('[data-filter]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===filter)));
- $('#gallery').innerHTML=items.slice(0,openGallery?items.length:6).map(([file,title,,vid],i)=>`<button data-photo="${i}" class="tile">${img(file)}${vid?'<i class="movie">'+icon('Play')+'</i>':''}<span>${esc(title)}${icon('Maximize2')}</span></button>`).join('');
+ $('#gallery').innerHTML=items.slice(0,openGallery?items.length:6).map(([file,title],i)=>`<button data-photo="${i}" class="tile">${img(file)}<span>${esc(title)}${icon('Maximize2')}</span></button>`).join('');
  $('#expand').hidden=items.length<=6;
  $('#expand').setAttribute('aria-expanded',openGallery);
  $('#expand').innerHTML=(openGallery?'Mostrar menos':'Mostrar más ('+(items.length-6)+')')+icon(openGallery?'Minus':'Plus');
@@ -172,25 +172,24 @@ $('#filters').onclick=e=>{let b=e.target.closest('button');if(b){filter=Number(b
 $('#expand').onclick=()=>{openGallery=!openGallery;gallery();if(!openGallery)$('#galeria').scrollIntoView()};
 gallery();
 
-const video=(file,play)=>`<video controls playsinline poster="assets/${file==='accidente'?'vuelo':'poster-'+file}.webp" preload="metadata" ${play?'autoplay':''} ${['lobos','martillo'].includes(file)?'loop':''} aria-label="${esc(file)}" src="assets/${file}.mp4">Tu navegador no puede reproducir este vídeo.</video>`;
 function modal(cls,html){
  inside.innerHTML=html;dialog.className=cls;
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;syncSound();
- inside.querySelectorAll('audio,video').forEach(m=>m.onplay=()=>inside.querySelectorAll('audio,video').forEach(o=>{if(o!==m)o.pause()}));
+ inside.querySelectorAll('audio').forEach(m=>m.onplay=()=>inside.querySelectorAll('audio').forEach(o=>{if(o!==m)o.pause()}));
 }
 function showPhoto(n){
  photoIndex=(n+items.length)%items.length;
- const [f,title,,v]=items[photoIndex];
+ const [f,title]=items[photoIndex];
  const focus=document.activeElement?.dataset.shift;
- modal('viewer',`<figure>${v?video(v,true):img(f,title,false)}<figcaption class="modalbar"><b>${photoIndex+1} / ${items.length}</b><h3 id="modalTitle">${esc(title)}</h3>
+ modal('viewer',`<figure>${img(f,title,false)}<figcaption class="modalbar"><b>${photoIndex+1} / ${items.length}</b><h3 id="modalTitle">${esc(title)}</h3>
  <button class="icon square" aria-label="Anterior" data-shift="-1">${icon('ChevronLeft')}</button><button class="icon square" aria-label="Siguiente" data-shift="1">${icon('ChevronRight')}</button></figcaption></figure>`);
  if(focus)inside.querySelector('[data-shift="'+focus+'"]')?.focus({preventScroll:true});
 }
 swipe(inside,d=>{if(dialog.classList.contains('viewer')&&inside.querySelector('[data-shift]'))showPhoto(photoIndex+d)});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape')menu(false);
- if(!['ArrowRight','ArrowLeft'].includes(e.key)||e.target.closest('video,audio'))return;
+ if(!['ArrowRight','ArrowLeft'].includes(e.key)||e.target.closest('audio'))return;
  let d=e.key==='ArrowRight'?1:-1;
  if(dialog.open){if(inside.querySelector('[data-shift]'))showPhoto(photoIndex+d)}
  else if(e.target.closest('.stage'))slide(d);
@@ -199,7 +198,7 @@ function article(){
  const entry=entradas.find(p=>location.hash==='#entrada/'+p.id);
  if(!entry){if(dialog.open)dialog.close();return}
  const p=entry;
- modal('reading',`<article class="article">${p.video?video(p.video,false):img(p.foto,p.titulo,false)}
+ modal('reading',`<article class="article">${img(p.foto,p.titulo,false)}
  <div class="inner"><div class="meta"><b>${esc(p.tipo)}</b> · ${fecha(p.fecha)}</div>
  <h3 id="modalTitle">${esc(p.titulo)}</h3>${p.texto.map(t=>'<p>'+esc(t)+'</p>').join('')}
  ${p.audio?`<div class="sound">${icon('Headphones')}${esc(p.sonido)}</div><audio controls preload="none" src="assets/${p.audio}.mp3"></audio>`:''}
@@ -230,9 +229,9 @@ function share(){
  const pub=/^https?:$/.test(location.protocol)&&!/^localhost$|^127\.|^0\.|^192\.168\.|^10\.|^172\.(1[6-9]|2\d|3[01])\.|^\[::1\]$|\.local$/i.test(location.hostname);
  const section=$('nav a[aria-current]')?.hash;
  const topic=section==='#ruta'?['roadmap','Descubre qué funciona ya en el valle, qué estamos probando y qué planeamos para el búnker, HELIOS‑7 y el cooperativo.']:
-  section==='#historia'?['historia','El vuelo 72 se parte sobre el valle. Entre los restos del avión y la próxima tormenta, una señal de radio te pone sobre la pista de HELIOS‑7. Lee la historia y mira el prólogo.']:null;
+  section==='#historia'?['historia','El vuelo 72 se parte sobre el valle. Entre los restos del avión y la próxima tormenta, una señal de radio te pone sobre la pista de HELIOS‑7. Descubre la historia.']:null;
  const url=p||!topic?location.href:location.href.split('#')[0]+section;
- const msg=p?'BELOW ZERO SKY — '+p.titulo+'\n\n'+p.resumen:topic?'BELOW ZERO SKY — '+(section==='#ruta'?'Roadmap':'La historia')+'\n\n'+topic[1]:'BELOW ZERO SKY\n\nEl vuelo 72 cayó en el valle. ¿Qué construirías antes de la primera tormenta? Descubre el mundo, el refugio y los avances de este juego de supervivencia en desarrollo.\n\n#BelowZeroSky #DesarrolloIndie';
+ const msg=p?'BELOW ZERO SKY — '+p.titulo+'\n\n'+p.resumen:topic?'BELOW ZERO SKY — '+(section==='#ruta'?'Roadmap':'La historia')+'\n\n'+topic[1]:'BELOW ZERO SKY\n\nEntre los pinos del campamento P24 hay un perro lobo. ¿Qué le enseñarías primero? Descubre el valle, el mercado y la vida bajo tierra antes de que llegue la tormenta.\n\n#BelowZeroSky #DesarrolloIndie';
  modal('share-dialog',`<section class="sharebox"><h3 id="modalTitle">Compartir ${p?'entrada':topic?.[0]||'proyecto'}</h3><p>${pub?'Copia el texto y el enlace para compartirlos.':'Copia el texto para tus redes. Esta vista local no tiene un enlace público.'}</p><textarea id="message" aria-label="Texto para compartir" rows="6">${esc(msg+(pub?'\n\n'+url:''))}</textarea><button class="btn primary" data-action="copiar">${icon('Copy')}Copiar texto</button></section>`);
 }
 document.addEventListener('click',async e=>{
@@ -241,7 +240,6 @@ document.addEventListener('click',async e=>{
  if(t.hasAttribute('data-close'))return closeModal();
  if(t.dataset.photo!=null)return showPhoto(Number(t.dataset.photo));
  if(t.dataset.shift)return showPhoto(photoIndex+Number(t.dataset.shift));
- if(t.dataset.action==='cine')modal('viewer',`${video('accidente',true)}<div class="modalbar"><h3 id="modalTitle">El accidente · Cinemática de introducción</h3><b>00:22</b></div>`);
  if(t.dataset.action==='compartir')share();
  if(t.dataset.action==='copiar'){
   const area=$('#message');area.focus();area.select();

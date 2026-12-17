@@ -1,4 +1,4 @@
-const revision = "dc0b777f-cd73-43c3-bc56-d823c6225ebe";
+const revision = "f2d23933-7b90-4840-8a1a-a106f8648ddd";
 
 const version = "0.1.2";
 
@@ -7,7 +7,7 @@ const entradas = [
     "id": "huellas-en-el-bosque",
     "fecha": "2026-12-17",
     "tipo": "Compañeros",
-    "foto": "puesto",
+    "foto": "mirada",
     "titulo": "Huellas en el bosque · Un perro lobo en P24",
     "resumen": "¿A quién llevarías contigo al salir del refugio? Una idea de la comunidad llegó al campamento. En El Valle V2 ya estamos probando cómo ganarnos la confianza de un perro lobo.",
     "texto": [
@@ -17,13 +17,17 @@ const entradas = [
       "En una prueba individual le pedimos que esperara, guardamos y volvimos a entrar. Allí seguía. Queremos comprobar cómo se desenvuelve en viajes más largos, en las orillas y en los pasillos estrechos del búnker.",
       "Gracias a quienes propusieron esta compañía y la idea de entrenar juntos. ¿Qué le enseñarías primero, a rastrear una prenda de un pasajero o a caminar en silencio cuando hay lobos cerca?"
     ],
-    "firma": "5dade496e6b155db0ad9"
+    "firma": "5dade496e6b155db0ad9",
+    "fotos": [
+      "paseo",
+      "espera"
+    ]
   },
   {
     "id": "una-ventana-para-volver",
     "fecha": "2026-12-17",
     "tipo": "Diario de desarrollo",
-    "foto": "radio",
+    "foto": "avion",
     "titulo": "Del avión al refugio, con la radio encendida",
     "resumen": "Recorrimos el primer capítulo de El Valle V2 desde el accidente hasta el cierre. Nos costó ocho días de juego y cuatro muertes. Estas son las pistas que nos habría gustado tener al salir del avión.",
     "texto": [
@@ -33,13 +37,17 @@ const entradas = [
       "El mercado de Los Adaptados está ahora junto al lago del noreste, fuera de la muralla. En el puesto de Bruno puedes desmantelar el generador para conseguir dos cables y tres piezas de chatarra. Después, habla con Ramiro si quieres aceptar «El último pozo».",
       "En la prueba de Windows usamos controles automatizados y conservamos la misma partida al corregir fallos. Pudimos seguir explorando después del cierre y volver a entrar con el inventario intacto. Queda comprobar cómo se orienta alguien que llega al valle por primera vez."
     ],
-    "firma": "3a200f09a4d26b418ef1"
+    "firma": "3a200f09a4d26b418ef1",
+    "fotos": [
+      "tormenta",
+      "hogar"
+    ]
   },
   {
     "id": "ocho-lechugas-por-gas",
     "fecha": "2026-12-14",
     "tipo": "Supervivencia",
-    "foto": "cultivo",
+    "foto": "mercado",
     "titulo": "Ocho lechugas por un cilindro de gas",
     "resumen": "¿Te sobra parte de la cosecha? En la versión en desarrollo, Ramiro te cambia ocho lechugas o doce papas por un cilindro pequeño. Con esa carga puedes cocinar seis truchas.",
     "texto": [
@@ -48,13 +56,17 @@ const entradas = [
       "Si prefieres gastar el gas en el huerto, el climatizador acelera el crecimiento de los cultivos cercanos un 35 %. Todavía tendrás que regarlos y darles la luz que necesiten.",
       "Cuando el mercado recupere la electricidad, Ramiro tendrá un encargo para ti. Antes de aceptar «El último pozo», revisa tus reservas. Ramiro deja de vender gas mientras dura la misión. En una prueba local con un invitado simulado, comprobamos que el corte y el avance de la misión se comparten en ambos sentidos."
     ],
-    "firma": "1b9c51d58a09d93b7033"
+    "firma": "1b9c51d58a09d93b7033",
+    "fotos": [
+      "invernadero",
+      "gas"
+    ]
   },
   {
     "id": "una-maleta-entre-dos",
     "fecha": "2026-12-14",
     "tipo": "Cooperativo",
-    "foto": "accidente",
+    "foto": "pinar",
     "titulo": "¿Qué queda en la maleta de tu compañero?",
     "resumen": "El invitado sacó parte del contenido de un maletín del vuelo 72. Cuando el anfitrión lo revisó, encontró solo lo que su compañero había dejado.",
     "texto": [
@@ -68,7 +80,7 @@ const entradas = [
     "id": "una-trucha-por-tres-semillas",
     "fecha": "2026-12-14",
     "tipo": "Exploración",
-    "foto": "cabana",
+    "foto": "puerto",
     "titulo": "Una trucha por tres semillas en Los Adaptados",
     "resumen": "En el muelle puedes conseguir la cena de hoy o empezar la cosecha de mañana. Si guardas la trucha, Mateo te la cambia por tres semillas de lechuga en la aldea al sur de la gasolinera.",
     "texto": [
@@ -84,7 +96,7 @@ const entradas = [
     "id": "primera-llave-inglesa",
     "fecha": "2026-12-14",
     "tipo": "Supervivencia",
-    "foto": "puesto",
+    "foto": "llave",
     "titulo": "Encontraste una llave inglesa. ¿Y ahora qué?",
     "resumen": "La primera vez que consigues una herramienta, aparece una pista debajo de tus objetivos. Pulsa F1 para ver cómo se usa en tres pasos con imágenes del juego.",
     "texto": [
@@ -98,7 +110,7 @@ const entradas = [
     "id": "que-lata-abrir",
     "fecha": "2026-12-14",
     "tipo": "Supervivencia",
-    "foto": "gasolinera",
+    "foto": "conserva",
     "titulo": "¿Qué lata abres primero?",
     "resumen": "La pasta al tomate, la sopa de pollo y las lentejas guisadas se suman a los frijoles de El Valle. Las cuatro latas pesan lo mismo, pero dos también te devuelven vida.",
     "texto": [
@@ -112,7 +124,7 @@ const entradas = [
     "id": "frijoles-de-el-valle",
     "fecha": "2026-12-14",
     "tipo": "Supervivencia",
-    "foto": "puesto",
+    "foto": "cocina",
     "titulo": "Frijoles de El Valle para el camino",
     "resumen": "¿Te queda una ración o llevas una lata vacía? Ahora puedes distinguirlas de un vistazo, tanto en la mochila como en la mano.",
     "texto": [
@@ -126,7 +138,7 @@ const entradas = [
     "id": "cuanto-falta-para-la-pala",
     "fecha": "2026-12-14",
     "tipo": "Supervivencia",
-    "foto": "vuelo",
+    "foto": "pala",
     "titulo": "¿Qué te falta para fabricar la pala?",
     "resumen": "Llevas tres unidades de madera y necesitas cinco. ¿Y la piedra? El nuevo panel del primer refugio te muestra cuánto llevas de cada recurso mientras recorres el bosque.",
     "texto": [
@@ -139,7 +151,7 @@ const entradas = [
     "id": "un-refugio-entre-dos",
     "fecha": "2026-12-13",
     "tipo": "Cooperativo",
-    "foto": "refugio",
+    "foto": "hogar",
     "titulo": "Un refugio entre dos",
     "resumen": "Tú cavas una galería y tu compañero tiende el cable para iluminarla. En las pruebas de cooperativo, los dos ven los cambios del búnker y pueden repartirse el trabajo.",
     "texto": [
@@ -154,7 +166,7 @@ const entradas = [
     "id": "unirse-con-direccion",
     "fecha": "2026-12-13",
     "tipo": "Cooperativo",
-    "foto": "puesto",
+    "foto": "campamento",
     "titulo": "Otra forma de entrar a la partida de un amigo",
     "resumen": "El menú «Jugar de a dos» permite escribir la dirección del anfitrión. Es el primer paso para jugar desde redes distintas y sigue en pruebas.",
     "texto": [
@@ -168,7 +180,7 @@ const entradas = [
     "id": "cuando-se-para-la-trituradora",
     "fecha": "2026-12-13",
     "tipo": "Taller",
-    "foto": "generadores",
+    "foto": "industria",
     "titulo": "Cuando se para la trituradora",
     "resumen": "Si la trituradora pide más energía de la que tienes, la batería puede seguir cargándose. Cuando reúne suficiente energía, la máquina retoma el pedido por su cuenta.",
     "texto": [
@@ -182,7 +194,7 @@ const entradas = [
     "id": "siete-piedras-en-la-mochila",
     "fecha": "2026-12-13",
     "tipo": "Cooperativo local",
-    "foto": "equipo",
+    "foto": "piedra",
     "titulo": "Volver a la partida con las siete piedras",
     "resumen": "¿Qué pasa si recoges materiales y vuelves a unirte a la partida antes del siguiente autoguardado? Probamos ese momento desde el lado del invitado.",
     "texto": [
@@ -195,7 +207,7 @@ const entradas = [
     "id": "volver-por-tus-cosas",
     "fecha": "2026-12-13",
     "tipo": "Exploración",
-    "foto": "equipo",
+    "foto": "explorador",
     "titulo": "Cómo volver por tus cosas",
     "resumen": "Si mueres durante una expedición, abre el mapa con M al reaparecer. La marca «Tus cosas» señala dónde quedaron los objetos que perdiste.",
     "texto": [
@@ -208,7 +220,7 @@ const entradas = [
     "id": "doce-piedras-junto-al-avion",
     "fecha": "2026-12-13",
     "tipo": "Supervivencia",
-    "foto": "vuelo",
+    "foto": "avion",
     "titulo": "Doce piedras junto al avión",
     "resumen": "En una partida nueva, busca seis montones de dos piedras cerca de los restos del vuelo 72. Si reservas cuatro para la pala y ocho para la mesa de trabajo, tienes justo las que pide la guía.",
     "texto": [
@@ -222,7 +234,7 @@ const entradas = [
     "id": "dos-objetivos-una-radio",
     "fecha": "2026-12-13",
     "tipo": "Historia",
-    "foto": "molinos",
+    "foto": "viento",
     "titulo": "La radio ya no oculta tu misión",
     "resumen": "Puedes seguir buscando agua mientras escuchas la llamada de HELIOS-7. La misión principal queda a la vista y la pista de radio aparece justo debajo.",
     "texto": [
@@ -236,7 +248,7 @@ const entradas = [
     "id": "dos-minutos-de-aire",
     "fecha": "2026-12-13",
     "tipo": "Supervivencia",
-    "foto": "vuelo",
+    "foto": "tormenta",
     "titulo": "Dos minutos para volver a cubierto",
     "resumen": "Si reapareces al aire libre en plena tormenta, tienes dos minutos de aire de reserva para regresar al refugio. Elige la ruta más corta y cierra la escotilla al entrar.",
     "texto": [
@@ -250,7 +262,7 @@ const entradas = [
     "id": "del-frigorifico-al-huerto",
     "fecha": "2026-12-13",
     "tipo": "Fabricación",
-    "foto": "cultivo",
+    "foto": "invernadero",
     "titulo": "Una nevera vieja puede regar tu huerto",
     "resumen": "Los tres trozos de plástico de una nevera alcanzan para fabricar un tubo de riego. Con él, la jardinera puede quedar al doble de distancia del depósito.",
     "texto": [
@@ -265,7 +277,7 @@ const entradas = [
     "id": "del-televisor-al-circuito",
     "fecha": "2026-12-12",
     "tipo": "Exploración",
-    "foto": "casa",
+    "foto": "calles",
     "titulo": "Del televisor al circuito",
     "resumen": "En los dormitorios del pueblo hay algo más que cajones. Lleva la llave inglesa y busca un televisor de tubo.",
     "texto": [
@@ -279,7 +291,7 @@ const entradas = [
     "id": "del-diario-al-taller",
     "fecha": "2026-12-12",
     "tipo": "Supervivencia",
-    "foto": "refugio",
+    "foto": "industria",
     "titulo": "¿Qué te falta para cerrar el refugio?",
     "resumen": "Abre la guía con J, busca la escotilla con B y revisa los materiales antes de fabricar.",
     "texto": [
@@ -294,7 +306,7 @@ const entradas = [
     "id": "primeros-pasos-bajo-tierra",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "pala",
     "titulo": "De la primera alerta a la mesa de trabajo",
     "resumen": "La radio te indica dónde refugiarte y ya puedes colocar la mesa sin fabricar antes un martillo.",
     "texto": [
@@ -308,7 +320,7 @@ const entradas = [
     "id": "herramientas-del-puesto",
     "fecha": "2026-12-12",
     "tipo": "Mundo",
-    "foto": "puesto",
+    "foto": "campamento",
     "titulo": "La llave está en el campamento",
     "resumen": "Ya puedes desmontar el generador averiado del puesto P24-B sin volver al búnker a fabricar la llave inglesa.",
     "texto": [
@@ -321,7 +333,7 @@ const entradas = [
     "id": "llave-del-campamento",
     "fecha": "2026-12-12",
     "tipo": "Mundo",
-    "foto": "puesto",
+    "foto": "llave",
     "titulo": "Seis giros en el puesto P24-B",
     "resumen": "Para desmontar el generador averiado del campamento ahora necesitas la llave inglesa. Puedes fabricarla desde el primer nivel.",
     "texto": [
@@ -335,7 +347,7 @@ const entradas = [
     "id": "maquinas-del-taller",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "industria",
     "titulo": "El taller se enciende",
     "resumen": "El brillo del horno, las chispas del banco y los pilotos de avería te dejan ver qué pasa en el taller mientras recorres el búnker.",
     "texto": [
@@ -349,7 +361,7 @@ const entradas = [
     "id": "industria-del-refugio",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "energia",
     "titulo": "Del mineral a la primera celda HELIOS",
     "resumen": "Cinco máquinas convierten la chatarra y el mineral del subsuelo en piezas para mantener el búnker, automatizarlo y almacenar energía.",
     "texto": [
@@ -364,7 +376,7 @@ const entradas = [
     "id": "progresion-tecnologica",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "industria",
     "titulo": "Cinco rangos para transformar tu refugio",
     "resumen": "Ahora puedes encontrar planos en el valle, estudiar componentes en la mesa de trabajo y llevar lo aprendido a la computadora del búnker.",
     "texto": [
@@ -379,7 +391,7 @@ const entradas = [
     "id": "accesorios-de-blender",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "cocina",
     "titulo": "Del banco de trabajo a la lámpara de lectura",
     "resumen": "Modelamos en Blender los accesorios de las cuatro habitaciones del búnker. En los niveles II y III ya se distinguen las costuras de las mantas y las uniones de cobre del riego.",
     "texto": [
@@ -393,7 +405,7 @@ const entradas = [
     "id": "ambiente-de-habitaciones",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "dormitorio",
     "titulo": "Así cambia el búnker por dentro",
     "resumen": "Al mejorar una habitación, sus muebles e iluminación cambian con ella. Puedes distinguir de un vistazo una cama de enfermería de la que usas para descansar.",
     "texto": [
@@ -407,7 +419,7 @@ const entradas = [
     "id": "niveles-de-habitacion",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "hogar",
     "titulo": "Más espacio para crecer",
     "resumen": "Cada habitación tiene tres niveles. Desde HELIOS puedes ver qué le falta a tu taller o cuánto ganaría tu huerto con otra lámpara.",
     "texto": [
@@ -421,7 +433,7 @@ const entradas = [
     "id": "habitaciones-del-bunker",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "dormitorio",
     "titulo": "Un lugar para cada tarea",
     "resumen": "Marca habitaciones en el plano, ponles nombre y controla sus luces desde el centro del búnker.",
     "texto": [
@@ -435,7 +447,7 @@ const entradas = [
     "id": "centro-de-control",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "generadores",
+    "foto": "energia",
     "titulo": "El centro de control del búnker",
     "resumen": "Si solo te queda un generador en marcha, ¿qué mantienes encendido? Ahora puedes elegir qué equipos reciben energía primero.",
     "texto": [
@@ -449,7 +461,7 @@ const entradas = [
     "id": "agua-del-subsuelo",
     "fecha": "2026-12-12",
     "tipo": "Supervivencia",
-    "foto": "agua",
+    "foto": "filtros",
     "titulo": "Agua limpia sin electricidad",
     "resumen": "Después de la primera tormenta llega un aviso por radio. El lago está contaminado y el agua que necesitas está bajo tus pies.",
     "texto": [
@@ -463,7 +475,7 @@ const entradas = [
     "id": "refugio",
     "fecha": "2026-12-12",
     "tipo": "Construcción",
-    "foto": "refugio",
+    "foto": "hogar",
     "titulo": "Un búnker de dos pisos",
     "resumen": "¿Cuánta energía hace falta para vivir bajo tierra? Lo probamos en un refugio de 360 m².",
     "texto": [
@@ -472,15 +484,15 @@ const entradas = [
       "Volvimos a abrir la partida para asegurarnos de que los 30 cables y las 24 conexiones de riego seguían en su sitio. La prueba terminó al bajar por la escalera y volver a pisar el suelo del huerto."
     ],
     "fotos": [
-      "generadores",
-      "huerto"
+      "energia",
+      "invernadero"
     ]
   },
   {
     "id": "vuelo-72",
     "fecha": "2026-12-12",
     "tipo": "Cinemática",
-    "foto": "vuelo",
+    "foto": "avion",
     "titulo": "Vuelo 72, el inicio de la historia",
     "resumen": "El pueblo, el fallo en pleno vuelo y la caída en el bosque que da comienzo a tu partida.",
     "texto": [
@@ -488,16 +500,15 @@ const entradas = [
       "Rodamos el prólogo dentro del valle con el mismo modelo de la cola que encontrarás al explorar los restos. El último plano toma la posición y la orientación del jugador. Tras el golpe, los motores dejan paso a la respiración del bosque y a los latidos.",
       "La secuencia dura 22 segundos. Se puede saltar con Esc o Espacio y volver a ver desde el menú de pausa. La voz de radio es sintética."
     ],
-    "video": "accidente",
     "fotos": [
-      "accidente"
+      "pinar"
     ]
   },
   {
     "id": "helios-7",
     "fecha": "2026-12-12",
     "tipo": "Misiones",
-    "foto": "molinos",
+    "foto": "aerogeneradores",
     "titulo": "Vuelve la luz a HELIOS‑7",
     "resumen": "Tres aerogeneradores, una avería y una razón para volver al norte del valle.",
     "texto": [
@@ -505,54 +516,47 @@ const entradas = [
       "Hay que acertar tres ajustes con la llave. Cada giro tiene su propio sonido y el progreso se guarda. Al completar el último, las aspas aceleran poco a poco, las luces de la estación cambian a blanco y la consola exterior permite recargar baterías para llevar al búnker.",
       "La recompensa es un panel solar y una batería de 2.000 Wh. El último cambio se escucha al caminar. Ahora cada torre emite su propio sonido según la velocidad de giro y la distancia."
     ],
-    "video": "helios",
     "audio": "aspas",
     "sonido": "El sonido de las aspas",
     "fotos": [
-      "estacion"
+      "viento"
     ]
   },
   {
     "id": "interiores",
     "fecha": "2026-12-11",
     "tipo": "Mundo",
-    "foto": "casa",
+    "foto": "calles",
     "titulo": "Las casas del pueblo cobran vida",
     "resumen": "Una sala con piano, cocinas amuebladas y pequeñas pistas sobre quién vivía aquí.",
     "texto": [
       "En la casa de la tertulia, los sillones miran hacia la chimenea. Hay un piano contra la pared y una mesa de comedor cerca de la entrada. Queríamos que al cruzar la puerta se entendiera cómo se usaba cada rincón antes de las tormentas.",
       "Al explorar el pueblo puedes registrar cajones y recuperar materiales de algunos muebles. Cada casa es también una decisión sobre qué vale la pena cargar de vuelta al refugio."
-    ],
-    "fotos": [
-      "pueblo",
-      "cabana"
     ]
   },
   {
     "id": "martillo",
     "fecha": "2026-12-11",
     "tipo": "Construcción",
-    "foto": "poster-martillo",
+    "foto": "martillo",
     "titulo": "El martillo y los refuerzos",
     "resumen": "La mano mantiene el agarre durante el golpe y cada material suena diferente.",
     "texto": [
       "El mensaje para reforzar aparece al tener el martillo en la mano. Para que el golpe se entienda en primera persona, ajustamos el pulgar y los dedos alrededor del mango y usamos la misma mano sin guante que sostiene la piedra.",
       "Las vigas permiten ampliar el búnker. A mayor profundidad, el metal cobra importancia. Al golpearlo se escucha un impacto distinto al de la madera."
-    ],
-    "video": "martillo"
+    ]
   },
   {
     "id": "manada",
     "fecha": "2026-12-11",
     "tipo": "Fauna",
-    "foto": "poster-lobos",
+    "foto": "niebla",
     "titulo": "El primer aullido",
     "resumen": "Un lobo te detecta y el resto de la manada responde desde el bosque.",
     "texto": [
       "Antes de que los lobos se acerquen, uno levanta la cabeza y aúlla. Los demás responden desde distintos puntos. Por la noche, el sonido da la primera pista sobre la dirección de la manada.",
       "Ajustamos el movimiento de la cabeza y la apertura del hocico al ritmo del sonido, tanto para el primer lobo como para los que le contestan."
     ],
-    "video": "lobos",
     "audio": "manada",
     "sonido": "La manada de noche"
   },
@@ -560,7 +564,7 @@ const entradas = [
     "id": "cultivos",
     "fecha": "2026-12-10",
     "tipo": "Supervivencia",
-    "foto": "cultivo",
+    "foto": "invernadero",
     "titulo": "Una cosecha para cada refugio",
     "resumen": "La luz, el agua disponible y el tiempo hasta la tormenta cambian qué conviene sembrar.",
     "texto": [
@@ -568,15 +572,15 @@ const entradas = [
       "Cada alimento sacia de forma distinta. Las tareas secundarias del huerto también tienen recompensas independientes, así que puedes empezar con el cultivo que mejor encaje en tu refugio."
     ],
     "fotos": [
-      "huerto",
-      "agua"
+      "cocina",
+      "filtros"
     ]
   },
   {
     "id": "equipo",
     "fecha": "2026-12-10",
     "tipo": "Jugabilidad",
-    "foto": "equipo",
+    "foto": "explorador",
     "titulo": "Preparar una expedición",
     "resumen": "Equipo, fabricación y misiones en el mapa del valle.",
     "texto": [
@@ -584,15 +588,15 @@ const entradas = [
       "Desde el mapa se ve el río, la carretera y el pueblo. Puedes localizar tu posición y seguir la misión activa. En el menú de fabricación puedes fijar una receta para consultar lo que falta."
     ],
     "fotos": [
-      "mapa",
-      "taller"
+      "martillo",
+      "pala"
     ]
   },
   {
     "id": "campamento",
     "fecha": "2026-12-10",
     "tipo": "Mundo",
-    "foto": "puesto",
+    "foto": "campamento",
     "titulo": "Una parada en el puesto P24-B",
     "resumen": "Un claro del bosque donde encender el fuego y rescatar piezas de un generador averiado.",
     "texto": [
@@ -600,121 +604,172 @@ const entradas = [
       "El generador del puesto está averiado. Puedes desmontarlo para recuperar un circuito y chatarra, dos recursos que te servirán al volver al búnker."
     ],
     "fotos": [
-      "via",
-      "gasolinera"
+      "sendero",
+      "pinar"
     ]
   }
 ];
 
 const medios = [
   [
-    "accidente",
+    "paseo",
+    "Encuentro en P24",
+    "Compañero"
+  ],
+  [
+    "bahia",
+    "La orilla de la aldea",
+    "Valle"
+  ],
+  [
+    "hogar",
+    "Al calor del refugio",
+    "Búnker"
+  ],
+  [
+    "avion",
     "Los restos del vuelo 72",
-    "El valle"
+    "Valle"
   ],
   [
-    "cabana",
-    "La cabaña del pescador",
-    "El valle"
-  ],
-  [
-    "molinos",
-    "El parque eólico del norte",
-    "El valle"
-  ],
-  [
-    "refugio",
-    "Dormitorio y taller",
-    "Búnker"
-  ],
-  [
-    "generadores",
-    "Sala de máquinas",
-    "Búnker"
-  ],
-  [
-    "huerto",
-    "Huerto subterráneo",
-    "Búnker"
-  ],
-  [
-    "vuelo",
-    "El accidente",
-    "Vídeos",
-    "accidente"
-  ],
-  [
-    "poster-helios",
-    "La reparación de I3",
-    "Vídeos",
-    "helios"
-  ],
-  [
-    "poster-lobos",
-    "La llamada de la manada",
-    "Vídeos",
-    "lobos"
-  ],
-  [
-    "pueblo",
-    "Calle del pueblo",
-    "El valle"
-  ],
-  [
-    "gasolinera",
-    "Gasolinera del Norte",
-    "El valle"
-  ],
-  [
-    "casa",
-    "Casa de la tertulia",
-    "El valle"
-  ],
-  [
-    "cultivo",
-    "La primera cosecha",
-    "Búnker"
+    "mercado",
+    "Una vuelta por el mercado",
+    "Valle"
   ],
   [
     "agua",
-    "Planta de agua",
+    "Las cascadas del oasis",
+    "Valle"
+  ],
+  [
+    "mirada",
+    "Un hocico curioso",
+    "Compañero"
+  ],
+  [
+    "espera",
+    "A la espera junto a la tienda",
+    "Compañero"
+  ],
+  [
+    "trote",
+    "Al trote junto al fuego",
+    "Compañero"
+  ],
+  [
+    "tormenta",
+    "Cuando llega la tormenta",
+    "Valle"
+  ],
+  [
+    "aerogeneradores",
+    "Los molinos de HELIOS",
+    "Valle"
+  ],
+  [
+    "campamento",
+    "Bajo el toldo del campamento",
+    "Valle"
+  ],
+  [
+    "puerto",
+    "El muelle de la laguna",
+    "Valle"
+  ],
+  [
+    "gas",
+    "La estación de gas",
+    "Valle"
+  ],
+  [
+    "muralla",
+    "La aldea desde las alturas",
+    "Valle"
+  ],
+  [
+    "cocina",
+    "La mesa del comedor",
     "Búnker"
   ],
   [
-    "radio",
-    "Radio del refugio",
+    "invernadero",
+    "El huerto bajo tierra",
     "Búnker"
   ],
   [
-    "mapa",
-    "Mapa y seguimiento de misión",
-    "Interfaz"
+    "filtros",
+    "La sala de filtros",
+    "Búnker"
   ],
   [
-    "equipo",
-    "Equipo del superviviente",
-    "Interfaz"
+    "industria",
+    "Un taller bajo tierra",
+    "Búnker"
   ],
   [
-    "taller",
-    "Fabricación",
-    "Interfaz"
+    "dormitorio",
+    "Un lugar para descansar",
+    "Búnker"
   ],
   [
-    "via",
-    "Sendero entre pinos",
-    "El valle"
+    "energia",
+    "Las instalaciones del búnker",
+    "Búnker"
   ],
   [
-    "puesto",
-    "Campamento P24-B",
-    "El valle"
+    "sendero",
+    "Un camino entre los pinos",
+    "Valle"
   ],
   [
-    "poster-martillo",
-    "El golpe del martillo",
-    "Vídeos",
-    "martillo"
+    "calles",
+    "En las calles del pueblo",
+    "Valle"
+  ],
+  [
+    "niebla",
+    "El bosque bajo la niebla",
+    "Valle"
+  ],
+  [
+    "explorador",
+    "Con la mochila a cuestas",
+    "Valle"
+  ],
+  [
+    "pinar",
+    "El claro del accidente",
+    "Valle"
+  ],
+  [
+    "viento",
+    "Al pie de los molinos",
+    "Valle"
+  ],
+  [
+    "martillo",
+    "Listo para construir",
+    "Equipo"
+  ],
+  [
+    "llave",
+    "Una llave entre los restos",
+    "Equipo"
+  ],
+  [
+    "conserva",
+    "Provisiones para el camino",
+    "Equipo"
+  ],
+  [
+    "pala",
+    "La primera pala",
+    "Equipo"
+  ],
+  [
+    "piedra",
+    "Piedra en mano",
+    "Equipo"
   ]
 ];
 
