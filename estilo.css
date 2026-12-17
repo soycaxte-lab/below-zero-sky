@@ -228,3 +228,16 @@ audio{width:100%;margin-bottom:18px}
  #diario .row{align-items:start;flex-direction:column;gap:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.cinema{width:min(94vw,1140px);background:#153f36;color:var(--paper)}
+.cinema .modalbar{padding:18px 62px 18px 23px;flex-wrap:wrap}
+.cinema .close{color:var(--ink)}
+.cinema video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(92dvh - 137px);object-fit:contain;background:#081712}
+.film-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 20px}
+.film-actions .more{color:var(--paper)}
+.film-actions .share{background:#fff9ed;color:var(--ink)}
+.film-actions .copied{width:auto;padding:8px 13px}
+.film-actions input{min-width:0;width:45%}
+[data-trailer] svg{fill:currentColor;width:18px}
+@media(max-width:620px){.cinema .modalbar{padding-left:15px}.film-actions{padding-inline:15px}.film-actions .share{width:auto;padding:8px 12px;font-size:12px}.film-actions .share span{display:inline}.film-actions .more{font-size:12px}}
+@media(max-height:500px){.cinema{width:min(96vw,157dvh)}.cinema video{max-height:90dvh}.cinema .modalbar,.film-actions{display:none}}

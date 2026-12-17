@@ -47,7 +47,7 @@ function swipe(el,change){
  let start;
  el.addEventListener('touchstart',e=>{start=e.touches[0]},{passive:true});
  el.addEventListener('touchend',e=>{
-  if(!start||e.target.closest('audio'))return;
+  if(!start||e.target.closest('video,audio'))return;
   let x=start.clientX-e.changedTouches[0].clientX,y=start.clientY-e.changedTouches[0].clientY;
   if(Math.abs(x)>55&&Math.abs(y)<Math.abs(x)*.55)change(Math.sign(x));
   start=null;
@@ -189,12 +189,25 @@ function showPhoto(n){
 swipe(inside,d=>{if(dialog.classList.contains('viewer')&&inside.querySelector('[data-shift]'))showPhoto(photoIndex+d)});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape')menu(false);
- if(!['ArrowRight','ArrowLeft'].includes(e.key)||e.target.closest('audio'))return;
+ if(!['ArrowRight','ArrowLeft'].includes(e.key)||e.target.closest('video,audio'))return;
  let d=e.key==='ArrowRight'?1:-1;
  if(dialog.open){if(inside.querySelector('[data-shift]'))showPhoto(photoIndex+d)}
  else if(e.target.closest('.stage'))slide(d);
 });
+function trailer(play){
+ modal('cinema',`<section>
+   <div class="modalbar"><h3 id="modalTitle">Below Zero Sky</h3><b>Tráiler · 0:50</b></div>
+   <video controls playsinline preload="metadata" aria-label="Tráiler de El Valle V2" aria-describedby="film-desc" poster="assets/paseo.webp" src="assets/valle-trailer.mp4">
+    <track kind="captions" src="assets/valle-es.vtt" srclang="es" label="Español">
+   </video>
+   <p id="film-desc" class="sr">Un explorador y un perro lobo recorren el bosque y visitan el mercado de la aldea. Una tormenta tóxica cubre el valle. Bajo tierra los esperan un huerto y el calor de la chimenea.</p>
+   <div class="film-actions"><a class="more" href="assets/valle-trailer.mp4">Abrir vídeo ${icon('ArrowUpRight')}</a><button class="share" aria-label="Copiar enlace del tráiler" data-film-link>${icon('Link2')}<span>Copiar enlace</span></button></div>
+ </section>`);
+ const video=inside.querySelector('video');
+ if(play)video.play().catch(()=>{}); // Los controles siguen disponibles si el navegador requiere otro toque.
+}
 function article(){
+ if(location.hash==='#trailer'){trailer(false);return}
  const entry=entradas.find(p=>location.hash==='#entrada/'+p.id);
  if(!entry){if(dialog.open)dialog.close();return}
  const p=entry;
@@ -209,6 +222,7 @@ function article(){
 let cameFrom='';
 function closeModal(){
  if(dialog.classList.contains('share-dialog')&&location.hash.startsWith('#entrada/')){article();return}
+ if(dialog.classList.contains('cinema')){history.replaceState(null,'',cameFrom||'#inicio');cameFrom=''}
  if(dialog.classList.contains('reading')){
   if(cameFrom){history.replaceState(null,'',cameFrom);cameFrom='';}
   else{history.replaceState(null,'','#diario');$('#diario').scrollIntoView()}
@@ -236,6 +250,15 @@ function share(){
 }
 document.addEventListener('click',async e=>{
  const t=e.target.closest('a,button');if(!t)return;
+ if(t.hasAttribute('data-trailer')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+   e.preventDefault();cameFrom=location.href;history.pushState(null,'','#trailer');trailer(true);return;
+ }
+ if(t.hasAttribute('data-film-link')){
+   const url=document.querySelector('link[rel=canonical]').href+'#trailer';
+   try{await navigator.clipboard.writeText(url);t.innerHTML=icon('Check')+'Enlace copiado';t.classList.add('copied')}
+   catch{t.outerHTML='<input aria-label="Enlace del tráiler" readonly value="'+esc(url)+'">';inside.querySelector('input').select()}
+   return;
+ }
  if(t.matches('a[href^="#entrada/"]'))cameFrom=location.href;
  if(t.hasAttribute('data-close'))return closeModal();
  if(t.dataset.photo!=null)return showPhoto(Number(t.dataset.photo));
