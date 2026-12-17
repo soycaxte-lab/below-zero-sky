@@ -1,8 +1,24 @@
-const revision = "3c57c8f3-cb4a-4137-b6b5-13b3730b28cc";
+const revision = "7e211d6e-35db-4a9d-bd4e-f1ac5b1e8a7d";
 
 const version = "0.1.2";
 
 const entradas = [
+  {
+    "id": "una-ventana-para-volver",
+    "fecha": "2026-12-17",
+    "tipo": "Diario de desarrollo",
+    "foto": "radio",
+    "titulo": "Del avión al refugio, con la radio encendida",
+    "resumen": "Recorrimos el primer capítulo de El Valle V2 desde el accidente hasta el cierre. Nos costó ocho días de juego y cuatro muertes. Estas son las pistas que nos habría gustado tener al salir del avión.",
+    "texto": [
+      "Al llegar al bosque, reserva una botella para el regreso. Beber directamente del río te cuesta 5 de vida y añade 18 de toxicidad. En el búnker puedes bombear agua a un depósito y filtrarla sin gastar batería.",
+      "Para el aire sí necesitas corriente. Conecta el filtro, revisa el cartucho y comprueba que la lámpara de la misión siga encendida. Ahora puedes cerrar la escotilla incluso si llevas el cable en la mano.",
+      "Sigue las estacas amarillas hasta P24. La llave inglesa te servirá para recuperar piezas del generador. Antes de marcharte, busca la nota de la guardia junto a la caja de herramientas. El walkie y la radio del refugio te ayudarán a aprovechar el tiempo entre tormentas.",
+      "El mercado de Los Adaptados está ahora junto al lago del noreste, fuera de la muralla. En el puesto de Bruno puedes desmantelar el generador para conseguir dos cables y tres piezas de chatarra. Después, habla con Ramiro si quieres aceptar «El último pozo».",
+      "En la prueba de Windows usamos controles automatizados y conservamos la misma partida al corregir fallos. Pudimos seguir explorando después del cierre y volver a entrar con el inventario intacto. Queda comprobar cómo se orienta alguien que llega al valle por primera vez."
+    ],
+    "firma": "3a200f09a4d26b418ef1"
+  },
   {
     "id": "ocho-lechugas-por-gas",
     "fecha": "2026-12-14",
@@ -711,7 +727,7 @@ const etapas = [
       ],
       [
         "Aire y energía",
-        "Controla la ventilación y los filtros. El generador respeta el apagado manual y las baterías pueden seguir cargándose si falta potencia para el taller. Las máquinas reanudan el trabajo cuando hay energía suficiente.",
+        "Enciende el filtro de aire, revisa el cartucho y alimenta la lámpara para completar el objetivo. La escotilla responde con el cable en la mano. Si la energía escasea, las baterías pueden seguir cargándose hasta que el taller vuelva a funcionar.",
         "base",
         "suministros"
       ],
@@ -723,7 +739,7 @@ const etapas = [
       ],
       [
         "Agua potable sin electricidad",
-        "La misión del agua empieza al terminar el primer refugio. Cava hacia los lados a seis metros de profundidad o más y conecta una bomba manual, un depósito y un filtro para obtener agua potable.",
+        "Beber agua del río sin tratar cuesta 5 de vida y suma 18 de toxicidad. Excava a seis metros de profundidad o más y conecta una bomba manual, un depósito y un filtro. Comprueba que el agua sea potable antes de llenar botellas.",
         "base",
         "agua-potable"
       ],
@@ -777,7 +793,7 @@ const etapas = [
       ],
       [
         "Trueque en Los Adaptados",
-        "Al sur de la gasolinera, revisa la oferta diaria de Bruno y visita el puesto de Ramiro. Cambia cosechas por gas y gana reputación para acceder a recargas y cilindros más grandes. Tras devolver la corriente al mercado, puedes aceptar «El último pozo». Consulta los precios y el objetivo con J.",
+        "Busca el mercado junto al lago del noreste, fuera de la muralla. Revisa la oferta diaria, cambia cosechas por gas y consulta los precios con J. Desmantela el generador de Bruno con la llave inglesa para conseguir dos cables y tres piezas de chatarra y acceder al encargo de Ramiro.",
         "valle",
         "los-adaptados"
       ],
@@ -798,6 +814,12 @@ const etapas = [
         "Usa el gas para cocinar, calentar agua, recuperar energía junto al calefactor o acelerar el huerto y el horno. El rango Aliado desbloquea el generador de gas. Con el pozo en servicio y el rango Protector, puedes instalar una toma y pagar tres entregas con 12 lechugas y 18 papas.",
         "base",
         "gas-del-bunker"
+      ],
+      [
+        "La última guardia",
+        "La nota del campamento abre una ruta hacia la ciudad. Recupera el receptor, vuelve a la mesa del refugio y escucha el canal de P24. Lleva el walkie cuando salgas a explorar.",
+        "helios",
+        "radio-p24"
       ]
     ]
   ],
@@ -819,7 +841,7 @@ const etapas = [
       ],
       [
         "El misterio de HELIOS",
-        "Sigue las pistas de radio junto a la misión principal y retoma tu partida dentro de HELIOS-7. El primer capítulo tiene un cierre que te permite seguir explorando el valle.",
+        "La ruta del primer capítulo se completó en una prueba de Windows con guardado y regreso tras el cierre. Estamos revisando la orientación, el combate y la recuperación de equipo para una primera partida sin guía.",
         "helios",
         "misterio-helios"
       ],
@@ -846,6 +868,18 @@ const etapas = [
         "En la superficie estamos probando cambios en la cantidad y el movimiento de las partículas para que se distinga cuándo arrecia el viento durante el temporal.",
         "valle",
         "rafagas-temporal"
+      ],
+      [
+        "El Valle en tercera persona",
+        "Alterna la cámara con V en la superficie y F9 bajo tierra. El explorador lleva en las manos los objetos equipados. Seguimos ajustando las posturas y los agarres de herramientas y suministros.",
+        "valle",
+        "valle-v2"
+      ],
+      [
+        "El regreso tras una caída",
+        "El mapa y una señal de luz te ayudan a recuperar tus cosas. Estamos probando la salida del río, las escaleras, los lugares de reaparición y el regreso a una zona despejada tras guardar y volver a entrar.",
+        "valle",
+        "regreso-al-valle"
       ]
     ]
   ],
